@@ -24153,5 +24153,919 @@
         }
       ]
     }
+  },
+  {
+    "timestamp": "2026-11-28T11:00:08.293134+00:00",
+    "participants": {
+      "oldCount": 254,
+      "newCount": 254,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "events": {
+      "oldCount": 1279,
+      "newCount": 1279,
+      "oldUniqueCount": 1277,
+      "newUniqueCount": 1277,
+      "added": [],
+      "removed": [],
+      "rosterChanged": []
+    }
+  },
+  {
+    "timestamp": "2026-11-29T11:00:02.641921+00:00",
+    "participants": {
+      "oldCount": 254,
+      "newCount": 250,
+      "added": [
+        {
+          "name": "Kovalenko, Anton",
+          "entries": [
+            {
+              "heat": "Heat 182A",
+              "event": "AC- SOLO 3",
+              "partner": "Bronshtein, Elly",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Petrova, Katusha",
+          "entries": [
+            {
+              "heat": "Heat 174",
+              "event": "AC-U21 Open Amateur BALLROOM Championship (W/T/VW/F/Q)",
+              "partner": "Petrov, Nathaniel",
+              "awards": null
+            },
+            {
+              "heat": "Heat 178",
+              "event": "AC-U21 Open Amateur LATIN Championship (C/S/R/P/J)",
+              "partner": "Petrov, Nathaniel",
+              "awards": null
+            }
+          ]
+        }
+      ],
+      "removed": [
+        {
+          "name": "Datta, Sudip",
+          "entries": [
+            {
+              "heat": "Heat 67",
+              "event": "G- SOLO - Bronze Cabaret",
+              "partner": "Skvirsky, Sofia",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Gruszko, Valerie",
+          "entries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-12+ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Orlov, Nikita",
+              "awards": null
+            },
+            {
+              "heat": "Heat 313",
+              "event": "AC-JR1 Amateur Gold BALLROOM  (F/VW)",
+              "partner": "Orlov, Nikita",
+              "awards": null
+            },
+            {
+              "heat": "Heat 312",
+              "event": "AC-JR1 Amateur Gold BALLROOM  (W/T/Q)",
+              "partner": "Orlov, Nikita",
+              "awards": null
+            },
+            {
+              "heat": "Heat 314",
+              "event": "AC-JR1 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Orlov, Nikita",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Liang, Lisa",
+          "entries": [
+            {
+              "heat": "Heat 21",
+              "event": "L-E Open Advanced SMOOTH Foxtrot",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 33",
+              "event": "L-E Open Advanced SMOOTH Tango",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 14",
+              "event": "L-E Open Advanced SMOOTH Viennese Waltz",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 11",
+              "event": "L-E Open Advanced SMOOTH Waltz",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 6",
+              "event": "L-E Open Full Gold SMOOTH Foxtrot",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 27",
+              "event": "L-E Open Full Gold SMOOTH Tango",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 38",
+              "event": "L-E Open Full Gold SMOOTH Viennese Waltz",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 32",
+              "event": "L-E Open Full Gold SMOOTH Waltz",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 47",
+              "event": "L-E Open Pre-Gold SMOOTH Tango",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 26",
+              "event": "L-E Open Pre-Gold SMOOTH Waltz",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 64",
+              "event": "L-E Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+              "partner": "Daich, Idan",
+              "awards": null
+            },
+            {
+              "heat": "Heat 66",
+              "event": "L-E Open Pro-Am SMOOTH Scholarship (W/T/F/VW)",
+              "partner": "Daich, Idan",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Mykytyn, Solomiia",
+          "entries": [
+            {
+              "heat": "Heat 359",
+              "event": "AC-12+ Amateur Pre-Champ/Champ LATIN Challenge (C/S/R/P/J)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 315",
+              "event": "AC-12+ Toronto Dancesport Open BALLROOM Challenge Cup (W/Q)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 313",
+              "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (F/VW)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 312",
+              "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 347",
+              "event": "AC-JR2 Amateur Pre-Champ LATIN  (C/R/S)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 348",
+              "event": "AC-JR2 Amateur Pre-Champ LATIN  (P/J)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            },
+            {
+              "heat": "Heat 310",
+              "event": "AC-YTH Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Motyl, Pavlo",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Orlov, Nikita",
+          "entries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-12+ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Gruszko, Valerie",
+              "awards": null
+            },
+            {
+              "heat": "Heat 313",
+              "event": "AC-JR1 Amateur Gold BALLROOM  (F/VW)",
+              "partner": "Gruszko, Valerie",
+              "awards": null
+            },
+            {
+              "heat": "Heat 312",
+              "event": "AC-JR1 Amateur Gold BALLROOM  (W/T/Q)",
+              "partner": "Gruszko, Valerie",
+              "awards": null
+            },
+            {
+              "heat": "Heat 314",
+              "event": "AC-JR1 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Gruszko, Valerie",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Skvirsky, Sofia",
+          "entries": [
+            {
+              "heat": "Heat 67",
+              "event": "G- SOLO - Bronze Cabaret",
+              "partner": "Datta, Sudip",
+              "awards": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "name": "Akhromenko, Ellie",
+          "oldEntryCount": 2,
+          "newEntryCount": 2,
+          "addedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 5",
+              "partner": "Zhelasko, Danny",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 4",
+              "partner": "Zhelasko, Danny",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Bronshtein, Elly",
+          "oldEntryCount": 6,
+          "newEntryCount": 7,
+          "addedEntries": [
+            {
+              "heat": "Heat 182A",
+              "event": "AC- SOLO 3",
+              "partner": "Kovalenko, Anton",
+              "awards": null
+            }
+          ],
+          "removedEntries": []
+        },
+        {
+          "name": "Chalmers, Pauline",
+          "oldEntryCount": 19,
+          "newEntryCount": 18,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 63",
+              "event": "L-D2 Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+              "partner": "Valdman, Timor",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Conde, Antonio",
+          "oldEntryCount": 154,
+          "newEntryCount": 154,
+          "addedEntries": [
+            {
+              "heat": "Heat 171",
+              "event": "L-C Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Marinaro, Karine",
+              "awards": null
+            },
+            {
+              "heat": "Heat 173",
+              "event": "L-D Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Nguyen, Anh",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 171",
+              "event": "L-C Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Marinaro, Karine",
+              "awards": null
+            },
+            {
+              "heat": "Heat 173",
+              "event": "L-D Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Nguyen, Anh",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Daich, Idan",
+          "oldEntryCount": 25,
+          "newEntryCount": 13,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 21",
+              "event": "L-E Open Advanced SMOOTH Foxtrot",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 33",
+              "event": "L-E Open Advanced SMOOTH Tango",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 14",
+              "event": "L-E Open Advanced SMOOTH Viennese Waltz",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 11",
+              "event": "L-E Open Advanced SMOOTH Waltz",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 6",
+              "event": "L-E Open Full Gold SMOOTH Foxtrot",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 27",
+              "event": "L-E Open Full Gold SMOOTH Tango",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 38",
+              "event": "L-E Open Full Gold SMOOTH Viennese Waltz",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 32",
+              "event": "L-E Open Full Gold SMOOTH Waltz",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 47",
+              "event": "L-E Open Pre-Gold SMOOTH Tango",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 26",
+              "event": "L-E Open Pre-Gold SMOOTH Waltz",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 64",
+              "event": "L-E Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+              "partner": "Liang, Lisa",
+              "awards": null
+            },
+            {
+              "heat": "Heat 66",
+              "event": "L-E Open Pro-Am SMOOTH Scholarship (W/T/F/VW)",
+              "partner": "Liang, Lisa",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Jin, Jewel",
+          "oldEntryCount": 2,
+          "newEntryCount": 2,
+          "addedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 4",
+              "partner": "Lama, Sean",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 3",
+              "partner": "Lama, Sean",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Jolin, Keira",
+          "oldEntryCount": 3,
+          "newEntryCount": 3,
+          "addedEntries": [
+            {
+              "heat": "Heat 46",
+              "event": "L-B Open Full Silver SMOOTH Waltz",
+              "partner": "Suanez, Vladimir",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 42",
+              "event": "L-A Open Full Silver SMOOTH Waltz",
+              "partner": "Suanez, Vladimir",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Komelkov, Vladyslav",
+          "oldEntryCount": 10,
+          "newEntryCount": 12,
+          "addedEntries": [
+            {
+              "heat": "Heat 207",
+              "event": "L-D Open Full Bronze BALLROOM Foxtrot",
+              "partner": "Si, Sylvia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 206",
+              "event": "L-D Open Full Bronze BALLROOM Tango",
+              "partner": "Si, Sylvia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 205",
+              "event": "L-D Open Full Bronze BALLROOM Waltz",
+              "partner": "Si, Sylvia",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 197",
+              "event": "L-D Closed Bronze 1 BALLROOM Waltz",
+              "partner": "Si, Sylvia",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Lama, Sean",
+          "oldEntryCount": 2,
+          "newEntryCount": 2,
+          "addedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 4",
+              "partner": "Jin, Jewel",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 3",
+              "partner": "Jin, Jewel",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Marinaro, Karine",
+          "oldEntryCount": 52,
+          "newEntryCount": 52,
+          "addedEntries": [
+            {
+              "heat": "Heat 171",
+              "event": "L-C Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Conde, Antonio",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 171",
+              "event": "L-C Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Conde, Antonio",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Motyl, Pavlo",
+          "oldEntryCount": 11,
+          "newEntryCount": 4,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 359",
+              "event": "AC-12+ Amateur Pre-Champ/Champ LATIN Challenge (C/S/R/P/J)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 315",
+              "event": "AC-12+ Toronto Dancesport Open BALLROOM Challenge Cup (W/Q)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 313",
+              "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (F/VW)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 312",
+              "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 347",
+              "event": "AC-JR2 Amateur Pre-Champ LATIN  (C/R/S)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 348",
+              "event": "AC-JR2 Amateur Pre-Champ LATIN  (P/J)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            },
+            {
+              "heat": "Heat 310",
+              "event": "AC-YTH Amateur Pre-Champ BALLROOM  (W/T/Q)",
+              "partner": "Mykytyn, Solomiia",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Nguyen, Anh",
+          "oldEntryCount": 102,
+          "newEntryCount": 102,
+          "addedEntries": [
+            {
+              "heat": "Heat 173",
+              "event": "L-D Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Conde, Antonio",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 173",
+              "event": "L-D Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+              "partner": "Conde, Antonio",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Petrov, Nathaniel",
+          "oldEntryCount": 11,
+          "newEntryCount": 13,
+          "addedEntries": [
+            {
+              "heat": "Heat 174",
+              "event": "AC-U21 Open Amateur BALLROOM Championship (W/T/VW/F/Q)",
+              "partner": "Petrova, Katusha",
+              "awards": null
+            },
+            {
+              "heat": "Heat 178",
+              "event": "AC-U21 Open Amateur LATIN Championship (C/S/R/P/J)",
+              "partner": "Petrova, Katusha",
+              "awards": null
+            }
+          ],
+          "removedEntries": []
+        },
+        {
+          "name": "Si, Sylvia",
+          "oldEntryCount": 10,
+          "newEntryCount": 12,
+          "addedEntries": [
+            {
+              "heat": "Heat 207",
+              "event": "L-D Open Full Bronze BALLROOM Foxtrot",
+              "partner": "Komelkov, Vladyslav",
+              "awards": null
+            },
+            {
+              "heat": "Heat 206",
+              "event": "L-D Open Full Bronze BALLROOM Tango",
+              "partner": "Komelkov, Vladyslav",
+              "awards": null
+            },
+            {
+              "heat": "Heat 205",
+              "event": "L-D Open Full Bronze BALLROOM Waltz",
+              "partner": "Komelkov, Vladyslav",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 197",
+              "event": "L-D Closed Bronze 1 BALLROOM Waltz",
+              "partner": "Komelkov, Vladyslav",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Suanez, Vladimir",
+          "oldEntryCount": 6,
+          "newEntryCount": 6,
+          "addedEntries": [
+            {
+              "heat": "Heat 46",
+              "event": "L-B Open Full Silver SMOOTH Waltz",
+              "partner": "Jolin, Keira",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 42",
+              "event": "L-A Open Full Silver SMOOTH Waltz",
+              "partner": "Jolin, Keira",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Valdman, Timor",
+          "oldEntryCount": 73,
+          "newEntryCount": 72,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 63",
+              "event": "L-D2 Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+              "partner": "Chalmers, Pauline",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Zhelasko, Danny",
+          "oldEntryCount": 21,
+          "newEntryCount": 21,
+          "addedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 5",
+              "partner": "Akhromenko, Ellie",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 4",
+              "partner": "Akhromenko, Ellie",
+              "awards": null
+            }
+          ]
+        }
+      ]
+    },
+    "events": {
+      "oldCount": 1279,
+      "newCount": 1272,
+      "oldUniqueCount": 1277,
+      "newUniqueCount": 1270,
+      "added": [
+        "AC- SOLO 5",
+        "L-B Open Full Silver SMOOTH Waltz",
+        "L-C Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+        "L-D Closed Bronze Pro-Am CARIBBEAN 3-Dance (MER/BAC/SAL)",
+        "L-D Open Full Bronze BALLROOM Foxtrot",
+        "L-D Open Full Bronze BALLROOM Tango",
+        "L-D Open Full Bronze BALLROOM Waltz"
+      ],
+      "removed": [
+        "AC-JR1 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+        "G- SOLO - Bronze Cabaret",
+        "L-C Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+        "L-D Closed Bronze 1 BALLROOM Waltz",
+        "L-D Closed Bronze Pro-Am CARRIBEAN 3-Dance (MER/BAC/SAL)",
+        "L-D2 Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+        "L-E Open Advanced SMOOTH Foxtrot",
+        "L-E Open Advanced SMOOTH Tango",
+        "L-E Open Advanced SMOOTH Viennese Waltz",
+        "L-E Open Advanced SMOOTH Waltz",
+        "L-E Open Full Gold SMOOTH Foxtrot",
+        "L-E Open Full Gold SMOOTH Tango",
+        "L-E Open Full Gold SMOOTH Viennese Waltz",
+        "L-E Open Full Gold SMOOTH Waltz"
+      ],
+      "rosterChanged": [
+        {
+          "event": "AC- SOLO 3",
+          "added": [
+            "Bronshtein, Elly",
+            "Kovalenko, Anton"
+          ],
+          "removed": [
+            "Jin, Jewel",
+            "Lama, Sean"
+          ]
+        },
+        {
+          "event": "AC- SOLO 4",
+          "added": [
+            "Jin, Jewel",
+            "Lama, Sean"
+          ],
+          "removed": [
+            "Akhromenko, Ellie",
+            "Zhelasko, Danny"
+          ]
+        },
+        {
+          "event": "AC-12+ Amateur Pre-Champ/Champ LATIN Challenge (C/S/R/P/J)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-12+ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+          "added": [],
+          "removed": [
+            "Gruszko, Valerie",
+            "Orlov, Nikita"
+          ]
+        },
+        {
+          "event": "AC-12+ Toronto Dancesport Open BALLROOM Challenge Cup (W/Q)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-JR1 Amateur Gold BALLROOM  (F/VW)",
+          "added": [],
+          "removed": [
+            "Gruszko, Valerie",
+            "Orlov, Nikita"
+          ]
+        },
+        {
+          "event": "AC-JR1 Amateur Gold BALLROOM  (W/T/Q)",
+          "added": [],
+          "removed": [
+            "Gruszko, Valerie",
+            "Orlov, Nikita"
+          ]
+        },
+        {
+          "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (F/VW)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-JR2 Amateur Pre-Champ BALLROOM  (W/T/Q)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-JR2 Amateur Pre-Champ LATIN  (C/R/S)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-JR2 Amateur Pre-Champ LATIN  (P/J)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "AC-U21 Open Amateur BALLROOM Championship (W/T/VW/F/Q)",
+          "added": [
+            "Petrov, Nathaniel",
+            "Petrova, Katusha"
+          ],
+          "removed": []
+        },
+        {
+          "event": "AC-U21 Open Amateur LATIN Championship (C/S/R/P/J)",
+          "added": [
+            "Petrov, Nathaniel",
+            "Petrova, Katusha"
+          ],
+          "removed": []
+        },
+        {
+          "event": "AC-YTH Amateur Pre-Champ BALLROOM  (W/T/Q)",
+          "added": [],
+          "removed": [
+            "Motyl, Pavlo",
+            "Mykytyn, Solomiia"
+          ]
+        },
+        {
+          "event": "L-A Open Full Silver SMOOTH Waltz",
+          "added": [],
+          "removed": [
+            "Jolin, Keira",
+            "Suanez, Vladimir"
+          ]
+        },
+        {
+          "event": "L-E Open Pre-Gold SMOOTH Tango",
+          "added": [],
+          "removed": [
+            "Daich, Idan",
+            "Liang, Lisa"
+          ]
+        },
+        {
+          "event": "L-E Open Pre-Gold SMOOTH Waltz",
+          "added": [],
+          "removed": [
+            "Daich, Idan",
+            "Liang, Lisa"
+          ]
+        },
+        {
+          "event": "L-E Open Pro-Am SMOOTH Championship (W/T/F/VW)",
+          "added": [],
+          "removed": [
+            "Daich, Idan",
+            "Liang, Lisa"
+          ]
+        },
+        {
+          "event": "L-E Open Pro-Am SMOOTH Scholarship (W/T/F/VW)",
+          "added": [],
+          "removed": [
+            "Daich, Idan",
+            "Liang, Lisa"
+          ]
+        }
+      ]
+    }
   }
 ]
