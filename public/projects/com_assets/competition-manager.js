@@ -168,20 +168,38 @@ class CompetitionManager {
  */
 const Favorites = {
   key: 'danceFavoriteCompetitors',
-  _cache: null,
+  _cache: null,   // Set of stored display names (what localStorage holds)
+  _keys: null,    // Set of normalized match keys derived from _cache
+  // Match key: the same dancer is sometimes spelled with/without accents or
+  // hyphens across competitions ("Malashenko, André" / "Malashenko, Andre",
+  // "Ann-Marie" / "Ann Marie"), so compare on letters only. Deliberately NOT
+  // fuzzy: "Kovalenko, Maria" and "Kovalenko, Daria" are different people.
+  norm(name) {
+    return String(name).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/[^a-z,]/g, '');
+  },
   all() {
     if (this._cache) return this._cache;
     let list = [];
     try { list = JSON.parse(localStorage.getItem(this.key) || '[]'); } catch (e) { /* private mode */ }
     this._cache = new Set(Array.isArray(list) ? list : []);
+    this._keys = new Set([...this._cache].map(n => this.norm(n)));
     return this._cache;
   },
-  has(name) { return this.all().has(name); },
+  has(name) { this.all(); return this._keys.has(this.norm(name)); },
   toggle(name) {
     const set = this.all();
-    if (set.has(name)) set.delete(name); else set.add(name);
+    const k = this.norm(name);
+    if (this._keys.has(k)) {
+      // Unstar every stored spelling of this person, not just this one.
+      for (const n of [...set]) if (this.norm(n) === k) set.delete(n);
+      this._keys.delete(k);
+    } else {
+      set.add(name);
+      this._keys.add(k);
+    }
     try { localStorage.setItem(this.key, JSON.stringify([...set])); } catch (e) { /* session-only */ }
-    return set.has(name);
+    return this._keys.has(k);
   },
   // Stable partition: favorites first, each group keeping the caller's order —
   // so pinning never fights the active sort (alphabetical, medals, …).
