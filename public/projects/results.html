@@ -245,6 +245,43 @@
             background: var(--accent-dim);
         }
 
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        #competitionSelect { max-width: 100%; text-overflow: ellipsis; }
+        .nav-links { flex-wrap: wrap; row-gap: 6px; }
+        .th-short { display: none; }
+
+        @media (max-width: 640px) {
+            .page-header { padding: 16px; }
+            .page-header h1 { font-size: 1.3em; letter-spacing: 0.02em; }
+            .container { padding: 16px; }
+            .tabs { margin-bottom: 16px; }
+            .tab-btn { flex: 1; padding: 10px 8px; font-size: 0.95em; }
+
+            /* Leaderboard: medal headers collapse to their emoji, cells tighten,
+               names may wrap — keeps all columns on a 360px screen. */
+            .leaderboard-table { font-size: 0.85em; }
+            .leaderboard-table th, .leaderboard-table td { padding: 8px 3px; }
+            .leaderboard-table th { letter-spacing: 0; }
+            .leaderboard-table .rank-col { width: 26px; }
+            .leaderboard-table .fav-col { width: 26px; padding: 0; }
+            .leaderboard-table .name-link { overflow-wrap: anywhere; }
+            .th-long { display: none; }
+            .th-short { display: inline; }
+
+            .comparison-table th, .comparison-table td { padding: 8px 6px; }
+            .comparison-table .heat-col { display: none; }
+            .comparison-table .heat-inline { display: block; }
+        }
+        .comparison-table .heat-inline {
+            display: none;
+            color: var(--text-secondary);
+            font-size: 0.85em;
+            margin-bottom: 2px;
+        }
+
         .empty-state {
             text-align: center;
             color: var(--text-secondary);
@@ -265,7 +302,7 @@
 <body>
     <div class="page-header">
         <h1><span id="competitionTitle">Dance Competition</span> — Results</h1>
-        <div class="subtitle">Full scoresheet results</div>
+        <div class="subtitle"><span id="competitionDates"></span>Full scoresheet results</div>
         <div style="margin-top:12px;">
             <div id="competitionSelector"></div>
         </div>
@@ -345,8 +382,8 @@
 
                 const compName = window.competitionManager.getCompetitionName();
                 const compDates = window.competitionManager.getActiveDateRange();
-                document.getElementById('competitionTitle').textContent =
-                    compDates ? `${compName} · ${compDates}` : compName;
+                document.getElementById('competitionTitle').textContent = compName;
+                document.getElementById('competitionDates').textContent = compDates ? `${compDates} · ` : '';
                 document.title = `${compName} — Results`;
                 window.competitionManager.renderSelector('competitionSelector');
 
@@ -433,17 +470,17 @@
             const favCount = pinned.filter(r => Favorites.has(r.name)).length;
 
             let html = `
-            <table class="leaderboard-table">
+            <div class="table-scroll"><table class="leaderboard-table">
                 <thead>
                     <tr>
                         <th class="fav-col" title="Favorites">★</th>
                         <th class="rank-col">#</th>
-                        <th>Competitor</th>
-                        <th class="${lbSortCol==='gold'?'sorted':''}" onclick="resortLb('gold')">🥇 Gold ${lbSortCol==='gold'?'↓':''}</th>
-                        <th class="${lbSortCol==='silver'?'sorted':''}" onclick="resortLb('silver')">🥈 Silver ${lbSortCol==='silver'?'↓':''}</th>
-                        <th class="${lbSortCol==='bronze'?'sorted':''}" onclick="resortLb('bronze')">🥉 Bronze ${lbSortCol==='bronze'?'↓':''}</th>
-                        <th class="${lbSortCol==='top5'?'sorted':''}" onclick="resortLb('top5')">Top 5 ${lbSortCol==='top5'?'↓':''}</th>
-                        <th class="${lbSortCol==='total'?'sorted':''}" onclick="resortLb('total')">Events ${lbSortCol==='total'?'↓':''}</th>
+                        <th><span class="th-long">Competitor</span><span class="th-short">Name</span></th>
+                        <th class="${lbSortCol==='gold'?'sorted':''}" onclick="resortLb('gold')" title="Gold">🥇<span class="th-long"> Gold</span> ${lbSortCol==='gold'?'↓':''}</th>
+                        <th class="${lbSortCol==='silver'?'sorted':''}" onclick="resortLb('silver')" title="Silver">🥈<span class="th-long"> Silver</span> ${lbSortCol==='silver'?'↓':''}</th>
+                        <th class="${lbSortCol==='bronze'?'sorted':''}" onclick="resortLb('bronze')" title="Bronze">🥉<span class="th-long"> Bronze</span> ${lbSortCol==='bronze'?'↓':''}</th>
+                        <th class="${lbSortCol==='top5'?'sorted':''}" onclick="resortLb('top5')" title="Top 5 finishes">Top<span class="th-long"> </span>5 ${lbSortCol==='top5'?'↓':''}</th>
+                        <th class="${lbSortCol==='total'?'sorted':''}" onclick="resortLb('total')" title="Events danced"><span class="th-long">Events</span><span class="th-short">Evts</span> ${lbSortCol==='total'?'↓':''}</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -462,7 +499,7 @@
                     <td style="text-align:center;color:var(--text-secondary);">${r.total}</td>
                 </tr>`;
             });
-            html += `</tbody></table>`;
+            html += `</tbody></table></div>`;
 
             document.getElementById('leaderboardContent').innerHTML = html;
             onLbSearch(document.getElementById('lbSearch').value);
@@ -596,9 +633,9 @@
                 });
             });
 
-            let html = `<table class="comparison-table">
+            let html = `<div class="table-scroll"><table class="comparison-table">
                 <thead><tr>
-                    <th>Heat</th>
+                    <th class="heat-col">Heat</th>
                     <th>Event</th>
                     ${selectedPeople.map(n => `<th>${formatName(n)}</th>`).join('')}
                 </tr></thead><tbody>`;
@@ -609,15 +646,15 @@
                 const section = isShared ? 'shared' : 'other';
                 if (section !== lastSection) {
                     const label = isShared ? '⚔️ Shared Heats' : 'Other Heats';
-                    html += `<tr><td colspan="${2 + selectedPeople.length}" style="padding:12px 14px 4px;font-size:0.75em;font-weight:600;text-transform:uppercase;color:var(--text-secondary);letter-spacing:0.1em;background:var(--bg-secondary);">${label}</td></tr>`;
+                    html += `<tr><td colspan="${2 + selectedPeople.length}" style="padding:12px 8px 4px;font-size:0.75em;font-weight:600;text-transform:uppercase;color:var(--text-secondary);letter-spacing:0.1em;background:var(--bg-secondary);">${label}</td></tr>`;
                     lastSection = section;
                 }
 
                 const [heatNum, ...evtParts] = heat.split('|');
                 const event = evtParts.join('|') || resultsData[heat]?.event || (lookup[heat] ? Object.values(lookup[heat])[0]?.event : '');
                 html += `<tr>
-                    <td style="color:var(--text-secondary);white-space:nowrap;">${heatNum}</td>
-                    <td style="font-size:0.85em;">${event}</td>
+                    <td class="heat-col" style="color:var(--text-secondary);white-space:nowrap;">${heatNum}</td>
+                    <td style="font-size:0.85em;"><span class="heat-inline">${heatNum}</span>${event}</td>
                     ${selectedPeople.map(n => {
                         const entry = lookup[heat]?.[n];
                         if (!entry) return `<td class="placement-cell dnc">–</td>`;
@@ -627,7 +664,7 @@
                 </tr>`;
             });
 
-            html += `</tbody></table>`;
+            html += `</tbody></table></div>`;
             el.innerHTML = html;
         }
 
