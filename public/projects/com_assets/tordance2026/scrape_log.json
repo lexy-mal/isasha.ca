@@ -25067,5 +25067,358 @@
         }
       ]
     }
+  },
+  {
+    "timestamp": "2026-11-29T11:00:33.378398+00:00",
+    "participants": {
+      "oldCount": 250,
+      "newCount": 250,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "events": {
+      "oldCount": 1272,
+      "newCount": 1272,
+      "oldUniqueCount": 1270,
+      "newUniqueCount": 1270,
+      "added": [],
+      "removed": [],
+      "rosterChanged": []
+    }
+  },
+  {
+    "timestamp": "2026-11-30T11:00:02.299313+00:00",
+    "participants": {
+      "oldCount": 250,
+      "newCount": 247,
+      "added": [],
+      "removed": [
+        {
+          "name": "Hamidi, Salma",
+          "entries": [
+            {
+              "heat": "Heat 175",
+              "event": "AC-AD SOLO - Medley",
+              "partner": "Jacobson, Irina",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Jacobson, Irina",
+          "entries": [
+            {
+              "heat": "Heat 175",
+              "event": "AC-AD SOLO - Medley",
+              "partner": "Hamidi, Salma",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Kovalenko, Anton",
+          "entries": [
+            {
+              "heat": "Heat 182A",
+              "event": "AC- SOLO 3",
+              "partner": "Bronshtein, Elly",
+              "awards": null
+            }
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "name": "Abbas, Alia",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 182",
+              "event": "AC- SOLO 2",
+              "partner": "Condescu, Anthony",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Akhromenko, Ellie",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 5",
+              "partner": "Zhelasko, Danny",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Anastasova, Sofiia",
+          "oldEntryCount": 10,
+          "newEntryCount": 10,
+          "addedEntries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Reznik, Yanatan",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-11U Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Reznik, Yanatan",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Bourov, Stephanie",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 181A",
+              "event": "AC- SOLO 1 -",
+              "partner": "Gulyaev, Andrey",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Bronshtein, Elly",
+          "oldEntryCount": 7,
+          "newEntryCount": 6,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 182A",
+              "event": "AC- SOLO 3",
+              "partner": "Kovalenko, Anton",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Condescu, Anthony",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 182",
+              "event": "AC- SOLO 2",
+              "partner": "Abbas, Alia",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Do, Chloe",
+          "oldEntryCount": 17,
+          "newEntryCount": 16,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 321",
+              "event": "A-JV1 Solo Individual Bronze BALLROOM Viennese Waltz (VW)",
+              "partner": null,
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Gulyaev, Andrey",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 181A",
+              "event": "AC- SOLO 1 -",
+              "partner": "Bourov, Stephanie",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Jin, Jewel",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 4",
+              "partner": "Lama, Sean",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Lama, Sean",
+          "oldEntryCount": 2,
+          "newEntryCount": 1,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 183",
+              "event": "AC- SOLO 4",
+              "partner": "Jin, Jewel",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Reznik, Yanatan",
+          "oldEntryCount": 6,
+          "newEntryCount": 6,
+          "addedEntries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Anastasova, Sofiia",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 317",
+              "event": "AC-11U Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+              "partner": "Anastasova, Sofiia",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Topolov, Stefan",
+          "oldEntryCount": 124,
+          "newEntryCount": 124,
+          "addedEntries": [
+            {
+              "heat": "Heat 300",
+              "event": "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+              "partner": "Xu, Angela",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 300",
+              "event": "L-B Closed Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+              "partner": "Xu, Angela",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Vaskiv, Emiliia",
+          "oldEntryCount": 4,
+          "newEntryCount": 2,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 239",
+              "event": "A-PD Pre-Comp. Solo Individual Basic LATIN Cha Cha (C)",
+              "partner": null,
+              "awards": null
+            },
+            {
+              "heat": "Heat 240",
+              "event": "A-PD Pre-Comp. Solo Individual Beginner LATIN (C/S)",
+              "partner": null,
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Xu, Angela",
+          "oldEntryCount": 13,
+          "newEntryCount": 13,
+          "addedEntries": [
+            {
+              "heat": "Heat 300",
+              "event": "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+              "partner": "Topolov, Stefan",
+              "awards": null
+            }
+          ],
+          "removedEntries": [
+            {
+              "heat": "Heat 300",
+              "event": "L-B Closed Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+              "partner": "Topolov, Stefan",
+              "awards": null
+            }
+          ]
+        },
+        {
+          "name": "Zhelasko, Danny",
+          "oldEntryCount": 21,
+          "newEntryCount": 20,
+          "addedEntries": [],
+          "removedEntries": [
+            {
+              "heat": "Heat 184",
+              "event": "AC- SOLO 5",
+              "partner": "Akhromenko, Ellie",
+              "awards": null
+            }
+          ]
+        }
+      ]
+    },
+    "events": {
+      "oldCount": 1272,
+      "newCount": 1266,
+      "oldUniqueCount": 1270,
+      "newUniqueCount": 1264,
+      "added": [
+        "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+        "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)"
+      ],
+      "removed": [
+        "A-PD Pre-Comp. Solo Individual Basic LATIN Cha Cha (C)",
+        "A-PD Pre-Comp. Solo Individual Beginner LATIN (C/S)",
+        "AC- SOLO 1 -",
+        "AC- SOLO 2",
+        "AC- SOLO 3",
+        "AC- SOLO 4",
+        "AC- SOLO 5",
+        "AC-AD SOLO - Medley"
+      ],
+      "rosterChanged": [
+        {
+          "event": "A-JV1 Solo Individual Bronze BALLROOM Viennese Waltz (VW)",
+          "added": [],
+          "removed": [
+            "Do, Chloe"
+          ]
+        },
+        {
+          "event": "AC-11U Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+          "added": [],
+          "removed": [
+            "Anastasova, Sofiia",
+            "Reznik, Yanatan"
+          ]
+        },
+        {
+          "event": "L-B Closed Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+          "added": [],
+          "removed": [
+            "Topolov, Stefan",
+            "Xu, Angela"
+          ]
+        }
+      ]
+    }
   }
 ]

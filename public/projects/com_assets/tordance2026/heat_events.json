@@ -6674,17 +6674,6 @@
     ]
   },
   {
-    "heat": "Heat 175",
-    "event": "AC-AD SOLO - Medley",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "08:04PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Hamidi, Salma",
-      "Jacobson, Irina"
-    ]
-  },
-  {
     "heat": "Heat 176",
     "event": "OPEN Professional BALLROOM Championships (W/T/VW/F/Q)",
     "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
@@ -6778,17 +6767,6 @@
     ]
   },
   {
-    "heat": "Heat 181A",
-    "event": "AC- SOLO 1 -",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "10:15PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Bourov, Stephanie",
-      "Gulyaev, Andrey"
-    ]
-  },
-  {
     "heat": "Heat 181",
     "event": "OPEN Professional SMOOTH Championships (W/T/F/VW)",
     "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
@@ -6797,50 +6775,6 @@
     "competitors": [
       "Derry, Patrick",
       "Trutneva, Anastasia"
-    ]
-  },
-  {
-    "heat": "Heat 182",
-    "event": "AC- SOLO 2",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "10:19PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Abbas, Alia",
-      "Condescu, Anthony"
-    ]
-  },
-  {
-    "heat": "Heat 182A",
-    "event": "AC- SOLO 3",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "10:23PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Bronshtein, Elly",
-      "Kovalenko, Anton"
-    ]
-  },
-  {
-    "heat": "Heat 183",
-    "event": "AC- SOLO 4",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "10:27PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Jin, Jewel",
-      "Lama, Sean"
-    ]
-  },
-  {
-    "heat": "Heat 184",
-    "event": "AC- SOLO 5",
-    "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-    "time": "10:31PM Saturday",
-    "awards": null,
-    "competitors": [
-      "Akhromenko, Ellie",
-      "Zhelasko, Danny"
     ]
   },
   {
@@ -7621,7 +7555,7 @@
     "heat": "Heat 211",
     "event": "G-F Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:10AM Sunday",
+    "time": "09:28AM Sunday",
     "awards": null,
     "competitors": [
       "Lo, Willie",
@@ -7632,7 +7566,7 @@
     "heat": "Heat 211",
     "event": "L-C Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:10AM Sunday",
+    "time": "09:28AM Sunday",
     "awards": null,
     "competitors": [
       "Komelkov, Vladyslav",
@@ -7643,7 +7577,7 @@
     "heat": "Heat 211",
     "event": "L-D Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:10AM Sunday",
+    "time": "09:28AM Sunday",
     "awards": null,
     "competitors": [
       "Lebedev, Ivan",
@@ -7654,7 +7588,7 @@
     "heat": "Heat 212",
     "event": "\"The Clock\" - 7+ Modern - 8 participants",
     "session": "Session 3 - Sunday",
-    "time": "09:15AM Sunday",
+    "time": "09:10AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -7664,7 +7598,7 @@
     "heat": "Heat 213",
     "event": "L-D Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:18AM Sunday",
+    "time": "09:33AM Sunday",
     "awards": null,
     "competitors": [
       "Komelkov, Vladyslav",
@@ -7675,7 +7609,7 @@
     "heat": "Heat 213",
     "event": "L-E Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:18AM Sunday",
+    "time": "09:33AM Sunday",
     "awards": null,
     "competitors": [
       "Lebedev, Ivan",
@@ -7686,7 +7620,7 @@
     "heat": "Heat 213",
     "event": "L-G2 Open Bronze Pro-Am SMOOTH 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:18AM Sunday",
+    "time": "09:33AM Sunday",
     "awards": null,
     "competitors": [
       "Montgomery, Geri",
@@ -7697,7 +7631,7 @@
     "heat": "Heat 214",
     "event": "\"Snow\" - 5+ modern - 6 participants",
     "session": "Session 3 - Sunday",
-    "time": "09:23AM Sunday",
+    "time": "09:13AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -7707,7 +7641,7 @@
     "heat": "Heat 215",
     "event": "\"Night Stars\" - 10+ Contemporary - 14 participants",
     "session": "Session 3 - Sunday",
-    "time": "09:26AM Sunday",
+    "time": "09:16AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -7717,7 +7651,7 @@
     "heat": "Heat 216",
     "event": "L-C Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:29AM Sunday",
+    "time": "09:38AM Sunday",
     "awards": null,
     "competitors": [
       "Komelkov, Vladyslav",
@@ -7728,7 +7662,7 @@
     "heat": "Heat 216",
     "event": "L-C Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:29AM Sunday",
+    "time": "09:38AM Sunday",
     "awards": null,
     "competitors": [
       "Cooperman, Tony",
@@ -7741,7 +7675,7 @@
     "heat": "Heat 216",
     "event": "L-F Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:29AM Sunday",
+    "time": "09:38AM Sunday",
     "awards": null,
     "competitors": [
       "Lebedev, Ivan",
@@ -7752,7 +7686,7 @@
     "heat": "Heat 217",
     "event": "G-F Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:34AM Sunday",
+    "time": "09:43AM Sunday",
     "awards": null,
     "competitors": [
       "Lo, Willie",
@@ -7763,7 +7697,7 @@
     "heat": "Heat 217",
     "event": "L-D Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:34AM Sunday",
+    "time": "09:43AM Sunday",
     "awards": null,
     "competitors": [
       "Komelkov, Vladyslav",
@@ -7774,7 +7708,7 @@
     "heat": "Heat 217",
     "event": "L-D Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:34AM Sunday",
+    "time": "09:43AM Sunday",
     "awards": null,
     "competitors": [
       "Cooperman, Tony",
@@ -7787,7 +7721,7 @@
     "heat": "Heat 217",
     "event": "L-H Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:34AM Sunday",
+    "time": "09:43AM Sunday",
     "awards": null,
     "competitors": [
       "Topolov, Stefan",
@@ -7798,7 +7732,7 @@
     "heat": "Heat 218",
     "event": "DUET - \"Friendship\" - 7+ Lyrics",
     "session": "Session 3 - Sunday",
-    "time": "09:39AM Sunday",
+    "time": "09:19AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -7808,7 +7742,7 @@
     "heat": "Heat 219",
     "event": "L-C Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
     "session": "Session 3 - Sunday",
-    "time": "09:42AM Sunday",
+    "time": "09:48AM Sunday",
     "awards": null,
     "competitors": [
       "Cooperman, Tony",
@@ -7821,7 +7755,7 @@
     "heat": "Heat 219",
     "event": "L-D Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
     "session": "Session 3 - Sunday",
-    "time": "09:42AM Sunday",
+    "time": "09:48AM Sunday",
     "awards": null,
     "competitors": [
       "Lebedev, Ivan",
@@ -7832,7 +7766,7 @@
     "heat": "Heat 220",
     "event": "\"Contemporary\" - 10+ Contemporary - 12 participants",
     "session": "Session 3 - Sunday",
-    "time": "09:50AM Sunday",
+    "time": "09:22AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -7842,7 +7776,7 @@
     "heat": "Heat 221",
     "event": "L-C Open Pro-Am INTERNATIONAL 10-Dance Championship (W/T/VW/F/Q)",
     "session": "Session 3 - Sunday",
-    "time": "09:53AM Sunday",
+    "time": "09:56AM Sunday",
     "awards": null,
     "competitors": [
       "Jackson, Jenn",
@@ -7853,7 +7787,7 @@
     "heat": "Heat 221",
     "event": "L-D2 Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
     "session": "Session 3 - Sunday",
-    "time": "09:53AM Sunday",
+    "time": "09:56AM Sunday",
     "awards": null,
     "competitors": [
       "Cooperman, Tony",
@@ -7864,7 +7798,7 @@
     "heat": "Heat 221",
     "event": "L-F Closed Silver Pro-Am INTERNATIONAL 6-Dance Championship (W/T/F)",
     "session": "Session 3 - Sunday",
-    "time": "09:53AM Sunday",
+    "time": "09:56AM Sunday",
     "awards": null,
     "competitors": [
       "Lebedev, Ivan",
@@ -7875,7 +7809,7 @@
     "heat": "Heat 222",
     "event": "SOLO - \"Zlata\" - 10+ Street Jazz",
     "session": "Session 3 - Sunday",
-    "time": "10:01AM Sunday",
+    "time": "09:25AM Sunday",
     "awards": null,
     "competitors": [
       "Dance by Khruzina, (DBK)"
@@ -8341,16 +8275,6 @@
   },
   {
     "heat": "Heat 239",
-    "event": "A-PD Pre-Comp. Solo Individual Basic LATIN Cha Cha (C)",
-    "session": "Session 3 - Sunday",
-    "time": "10:59AM Sunday",
-    "awards": null,
-    "competitors": [
-      "Vaskiv, Emiliia"
-    ]
-  },
-  {
-    "heat": "Heat 239",
     "event": "L-JV2 Pre-Comp. Assisted Beginner BALLROOM /LATIN (W/C)",
     "session": "Session 3 - Sunday",
     "time": "10:59AM Sunday",
@@ -8391,16 +8315,6 @@
     "awards": null,
     "competitors": [
       "Rascanu, Sebi"
-    ]
-  },
-  {
-    "heat": "Heat 240",
-    "event": "A-PD Pre-Comp. Solo Individual Beginner LATIN (C/S)",
-    "session": "Session 3 - Sunday",
-    "time": "11:05AM Sunday",
-    "awards": null,
-    "competitors": [
-      "Vaskiv, Emiliia"
     ]
   },
   {
@@ -10506,7 +10420,16 @@
     "awards": null,
     "competitors": [
       "Olavide, Carlos",
-      "Romanov, Anna",
+      "Romanov, Anna"
+    ]
+  },
+  {
+    "heat": "Heat 300",
+    "event": "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+    "session": "Session 3 - Sunday",
+    "time": "12:52PM Sunday",
+    "awards": null,
+    "competitors": [
       "Topolov, Stefan",
       "Xu, Angela"
     ]
@@ -11279,13 +11202,11 @@
     "time": "02:37PM Sunday",
     "awards": null,
     "competitors": [
-      "Anastasova, Sofiia",
       "Gontcharov, Ivan",
       "Murzin, Nicole",
       "Mykhailutsa, Nikol",
       "Orlov, Maxim",
       "Popov, Daniel",
-      "Reznik, Yanatan",
       "Selivanov, Julianna"
     ]
   },
@@ -11304,6 +11225,17 @@
       "Rotbart, Stanley",
       "Tsytsarin, Camilla",
       "Ubedashvilli, Milana"
+    ]
+  },
+  {
+    "heat": "Heat 317",
+    "event": "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+    "session": "Session 3 - Sunday",
+    "time": "02:37PM Sunday",
+    "awards": null,
+    "competitors": [
+      "Anastasova, Sofiia",
+      "Reznik, Yanatan"
     ]
   },
   {
@@ -11396,7 +11328,6 @@
     "time": "03:08PM Sunday",
     "awards": null,
     "competitors": [
-      "Do, Chloe",
       "Shahbazyan, Mikayla"
     ]
   },

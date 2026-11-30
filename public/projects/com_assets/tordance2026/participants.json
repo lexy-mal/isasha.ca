@@ -8,14 +8,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Condescu, Anthony",
         "awards": null
-      },
-      {
-        "heat": "Heat 182",
-        "event": "AC- SOLO 2",
-        "time": "10:19PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Condescu, Anthony",
-        "awards": null
       }
     ]
   },
@@ -132,14 +124,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Zhelasko, Danny",
         "awards": null
-      },
-      {
-        "heat": "Heat 184",
-        "event": "AC- SOLO 5",
-        "time": "10:31PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Zhelasko, Danny",
-        "awards": null
       }
     ]
   },
@@ -235,7 +219,7 @@
       },
       {
         "heat": "Heat 317",
-        "event": "AC-11U Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+        "event": "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
         "time": "02:37PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Reznik, Yanatan",
@@ -988,14 +972,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Gulyaev, Andrey",
         "awards": null
-      },
-      {
-        "heat": "Heat 181A",
-        "event": "AC- SOLO 1 -",
-        "time": "10:15PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Gulyaev, Andrey",
-        "awards": null
       }
     ]
   },
@@ -1053,14 +1029,6 @@
   },
   "Bronshtein, Elly": {
     "entries": [
-      {
-        "heat": "Heat 182A",
-        "event": "AC- SOLO 3",
-        "time": "10:23PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Kovalenko, Anton",
-        "awards": null
-      },
       {
         "heat": "Heat 330",
         "event": "L-JV1 Mixed-Am Pre-Bronze BALLROOM  (W/T)",
@@ -2996,14 +2964,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Abbas, Alia",
         "awards": null
-      },
-      {
-        "heat": "Heat 182",
-        "event": "AC- SOLO 2",
-        "time": "10:19PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Abbas, Alia",
-        "awards": null
       }
     ]
   },
@@ -3108,7 +3068,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "McIntyre, Lauralyn",
         "awards": null
@@ -3116,7 +3076,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "McIntyre, Lauralyn",
         "awards": null
@@ -3124,7 +3084,7 @@
       {
         "heat": "Heat 219",
         "event": "L-C Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "McIntyre, Lauralyn",
         "awards": null
@@ -3132,7 +3092,7 @@
       {
         "heat": "Heat 221",
         "event": "L-D2 Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "McIntyre, Lauralyn",
         "awards": null
@@ -3576,7 +3536,7 @@
       {
         "heat": "Heat 212",
         "event": "\"The Clock\" - 7+ Modern - 8 participants",
-        "time": "09:15AM Sunday",
+        "time": "09:10AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -3584,7 +3544,7 @@
       {
         "heat": "Heat 214",
         "event": "\"Snow\" - 5+ modern - 6 participants",
-        "time": "09:23AM Sunday",
+        "time": "09:13AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -3592,7 +3552,7 @@
       {
         "heat": "Heat 215",
         "event": "\"Night Stars\" - 10+ Contemporary - 14 participants",
-        "time": "09:26AM Sunday",
+        "time": "09:16AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -3600,7 +3560,7 @@
       {
         "heat": "Heat 218",
         "event": "DUET - \"Friendship\" - 7+ Lyrics",
-        "time": "09:39AM Sunday",
+        "time": "09:19AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -3608,7 +3568,7 @@
       {
         "heat": "Heat 220",
         "event": "\"Contemporary\" - 10+ Contemporary - 12 participants",
-        "time": "09:50AM Sunday",
+        "time": "09:22AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -3616,7 +3576,7 @@
       {
         "heat": "Heat 222",
         "event": "SOLO - \"Zlata\" - 10+ Street Jazz",
-        "time": "10:01AM Sunday",
+        "time": "09:25AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
         "awards": null
@@ -4543,14 +4503,6 @@
         "time": "02:32PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Nor-Arevian, Arthur",
-        "awards": null
-      },
-      {
-        "heat": "Heat 321",
-        "event": "A-JV1 Solo Individual Bronze BALLROOM Viennese Waltz (VW)",
-        "time": "03:08PM Sunday",
-        "session": "Session 3 - Sunday",
-        "partner": null,
         "awards": null
       },
       {
@@ -6424,26 +6376,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Bourov, Stephanie",
         "awards": null
-      },
-      {
-        "heat": "Heat 181A",
-        "event": "AC- SOLO 1 -",
-        "time": "10:15PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Bourov, Stephanie",
-        "awards": null
-      }
-    ]
-  },
-  "Hamidi, Salma": {
-    "entries": [
-      {
-        "heat": "Heat 175",
-        "event": "AC-AD SOLO - Medley",
-        "time": "08:04PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Jacobson, Irina",
-        "awards": null
       }
     ]
   },
@@ -7492,7 +7424,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Shelkovyy, Yuriy",
         "awards": null
@@ -7500,7 +7432,7 @@
       {
         "heat": "Heat 219",
         "event": "L-C Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Shelkovyy, Yuriy",
         "awards": null
@@ -7508,7 +7440,7 @@
       {
         "heat": "Heat 221",
         "event": "L-C Open Pro-Am INTERNATIONAL 10-Dance Championship (W/T/VW/F/Q)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Shelkovyy, Yuriy",
         "awards": null
@@ -7579,32 +7511,12 @@
       }
     ]
   },
-  "Jacobson, Irina": {
-    "entries": [
-      {
-        "heat": "Heat 175",
-        "event": "AC-AD SOLO - Medley",
-        "time": "08:04PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Hamidi, Salma",
-        "awards": null
-      }
-    ]
-  },
   "Jin, Jewel": {
     "entries": [
       {
         "heat": "Heat 179",
         "event": "AC-AD Open Amateur LATIN Championship (C/S/R/P/J)",
         "time": "09:23PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Lama, Sean",
-        "awards": null
-      },
-      {
-        "heat": "Heat 183",
-        "event": "AC- SOLO 4",
-        "time": "10:27PM Saturday",
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Lama, Sean",
         "awards": null
@@ -8148,7 +8060,7 @@
       {
         "heat": "Heat 211",
         "event": "L-C Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Si, Sylvia",
         "awards": null
@@ -8156,7 +8068,7 @@
       {
         "heat": "Heat 213",
         "event": "L-D Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Si, Sylvia",
         "awards": null
@@ -8164,7 +8076,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Si, Sylvia",
         "awards": null
@@ -8172,7 +8084,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Si, Sylvia",
         "awards": null
@@ -8375,18 +8287,6 @@
         "time": "07:06PM Sunday Later rounds: 3@07:38PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": null,
-        "awards": null
-      }
-    ]
-  },
-  "Kovalenko, Anton": {
-    "entries": [
-      {
-        "heat": "Heat 182A",
-        "event": "AC- SOLO 3",
-        "time": "10:23PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Bronshtein, Elly",
         "awards": null
       }
     ]
@@ -8952,14 +8852,6 @@
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Jin, Jewel",
         "awards": null
-      },
-      {
-        "heat": "Heat 183",
-        "event": "AC- SOLO 4",
-        "time": "10:27PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Jin, Jewel",
-        "awards": null
       }
     ]
   },
@@ -9224,7 +9116,7 @@
       {
         "heat": "Heat 211",
         "event": "L-D Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ueno, Linda",
         "awards": null
@@ -9232,7 +9124,7 @@
       {
         "heat": "Heat 213",
         "event": "L-E Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ma, Amelia",
         "awards": null
@@ -9240,7 +9132,7 @@
       {
         "heat": "Heat 216",
         "event": "L-F Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ma, Amelia",
         "awards": null
@@ -9248,7 +9140,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ueno, Linda",
         "awards": null
@@ -9256,7 +9148,7 @@
       {
         "heat": "Heat 219",
         "event": "L-D Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ueno, Linda",
         "awards": null
@@ -9264,7 +9156,7 @@
       {
         "heat": "Heat 221",
         "event": "L-F Closed Silver Pro-Am INTERNATIONAL 6-Dance Championship (W/T/F)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Ma, Amelia",
         "awards": null
@@ -9964,7 +9856,7 @@
       {
         "heat": "Heat 211",
         "event": "G-F Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Stytsenko, Kateryna",
         "awards": null
@@ -9972,7 +9864,7 @@
       {
         "heat": "Heat 217",
         "event": "G-F Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Stytsenko, Kateryna",
         "awards": null
@@ -10328,7 +10220,7 @@
       {
         "heat": "Heat 213",
         "event": "L-E Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -10336,7 +10228,7 @@
       {
         "heat": "Heat 216",
         "event": "L-F Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -10344,7 +10236,7 @@
       {
         "heat": "Heat 221",
         "event": "L-F Closed Silver Pro-Am INTERNATIONAL 6-Dance Championship (W/T/F)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -11488,7 +11380,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Cooperman, Tony",
         "awards": null
@@ -11496,7 +11388,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Cooperman, Tony",
         "awards": null
@@ -11504,7 +11396,7 @@
       {
         "heat": "Heat 219",
         "event": "L-C Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Cooperman, Tony",
         "awards": null
@@ -11512,7 +11404,7 @@
       {
         "heat": "Heat 221",
         "event": "L-D2 Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Cooperman, Tony",
         "awards": null
@@ -11728,7 +11620,7 @@
       {
         "heat": "Heat 213",
         "event": "L-G2 Open Bronze Pro-Am SMOOTH 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Topolov, Stefan",
         "awards": null
@@ -16731,7 +16623,7 @@
       },
       {
         "heat": "Heat 317",
-        "event": "AC-11U Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
+        "event": "AC-12++ Amateur Silver/Gold BALLROOM Challenge (W/T/Q)",
         "time": "02:37PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Anastasova, Sofiia",
@@ -19592,7 +19484,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Jackson, Jenn",
         "awards": null
@@ -19600,7 +19492,7 @@
       {
         "heat": "Heat 219",
         "event": "L-C Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Jackson, Jenn",
         "awards": null
@@ -19608,7 +19500,7 @@
       {
         "heat": "Heat 221",
         "event": "L-C Open Pro-Am INTERNATIONAL 10-Dance Championship (W/T/VW/F/Q)",
-        "time": "09:53AM Sunday",
+        "time": "09:56AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Jackson, Jenn",
         "awards": null
@@ -19864,7 +19756,7 @@
       {
         "heat": "Heat 211",
         "event": "L-C Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Komelkov, Vladyslav",
         "awards": null
@@ -19872,7 +19764,7 @@
       {
         "heat": "Heat 213",
         "event": "L-D Closed Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Komelkov, Vladyslav",
         "awards": null
@@ -19880,7 +19772,7 @@
       {
         "heat": "Heat 216",
         "event": "L-C Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:29AM Sunday",
+        "time": "09:38AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Komelkov, Vladyslav",
         "awards": null
@@ -19888,7 +19780,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Bronze Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Komelkov, Vladyslav",
         "awards": null
@@ -20728,7 +20620,7 @@
       {
         "heat": "Heat 211",
         "event": "G-F Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lo, Willie",
         "awards": null
@@ -20736,7 +20628,7 @@
       {
         "heat": "Heat 217",
         "event": "G-F Open Gold Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lo, Willie",
         "awards": null
@@ -21572,7 +21464,7 @@
       {
         "heat": "Heat 213",
         "event": "L-G2 Open Bronze Pro-Am SMOOTH 3-Dance (W/T/F)",
-        "time": "09:18AM Sunday",
+        "time": "09:33AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Montgomery, Geri",
         "awards": null
@@ -21580,7 +21472,7 @@
       {
         "heat": "Heat 217",
         "event": "L-H Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Young, Eleanor",
         "awards": null
@@ -22003,7 +21895,7 @@
       },
       {
         "heat": "Heat 300",
-        "event": "L-B Closed Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+        "event": "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
         "time": "12:52PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Xu, Angela",
@@ -22748,7 +22640,7 @@
       {
         "heat": "Heat 211",
         "event": "L-D Closed Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:10AM Sunday",
+        "time": "09:28AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -22756,7 +22648,7 @@
       {
         "heat": "Heat 217",
         "event": "L-D Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -22764,7 +22656,7 @@
       {
         "heat": "Heat 219",
         "event": "L-D Open Pro-Am BALLROOM Championship (W/T/VW/F/Q)",
-        "time": "09:42AM Sunday",
+        "time": "09:48AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Lebedev, Ivan",
         "awards": null
@@ -23799,22 +23691,6 @@
         "time": "10:36AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Kuruts, Davyd",
-        "awards": null
-      },
-      {
-        "heat": "Heat 239",
-        "event": "A-PD Pre-Comp. Solo Individual Basic LATIN Cha Cha (C)",
-        "time": "10:59AM Sunday",
-        "session": "Session 3 - Sunday",
-        "partner": null,
-        "awards": null
-      },
-      {
-        "heat": "Heat 240",
-        "event": "A-PD Pre-Comp. Solo Individual Beginner LATIN (C/S)",
-        "time": "11:05AM Sunday",
-        "session": "Session 3 - Sunday",
-        "partner": null,
         "awards": null
       }
     ]
@@ -24863,7 +24739,7 @@
       },
       {
         "heat": "Heat 300",
-        "event": "L-B Closed Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
+        "event": "L-B Open Newcomer Pro-Am LATIN 3-Dance (C/R/S)",
         "time": "12:52PM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Topolov, Stefan",
@@ -25240,7 +25116,7 @@
       {
         "heat": "Heat 217",
         "event": "L-H Open Silver Pro-Am BALLROOM 3-Dance (W/T/F)",
-        "time": "09:34AM Sunday",
+        "time": "09:43AM Sunday",
         "session": "Session 3 - Sunday",
         "partner": "Topolov, Stefan",
         "awards": null
@@ -25669,14 +25545,6 @@
         "heat": "Heat 179",
         "event": "AC-AD Open Amateur LATIN Championship (C/S/R/P/J)",
         "time": "09:23PM Saturday",
-        "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
-        "partner": "Akhromenko, Ellie",
-        "awards": null
-      },
-      {
-        "heat": "Heat 184",
-        "event": "AC- SOLO 5",
-        "time": "10:31PM Saturday",
         "session": "Session 2 - Saturday Evening - HOLLYWOOD - Night at the Oscars",
         "partner": "Akhromenko, Ellie",
         "awards": null
