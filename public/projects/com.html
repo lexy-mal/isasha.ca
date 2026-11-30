@@ -207,6 +207,25 @@
             color: var(--text-secondary);
         }
 
+        .participant-item .participant-name { flex: 1; min-width: 0; }
+        .participant-item .participant-meta { display: flex; align-items: center; gap: 6px; }
+        .participant-item.is-favorite { border-left-color: var(--gold, #f5c542); }
+
+        .fav-star {
+            background: none;
+            border: none;
+            padding: 2px 4px;
+            font-size: 1.05em;
+            line-height: 1;
+            cursor: pointer;
+            color: var(--text-secondary);
+            opacity: 0.55;
+        }
+        .fav-star:hover { opacity: 1; }
+        .fav-star.on { color: var(--gold, #f5c542); opacity: 1; }
+        .person-name .fav-star { font-size: 0.8em; vertical-align: middle; }
+        .person-name .fav-star.on, .participant-item .fav-star.on { color: var(--gold, #f5c542); }
+
         .content-area {
             min-height: 600px;
         }
@@ -1232,6 +1251,32 @@
         let competitionStartDate = null;
         let competitionEndDate = null;
         let overlayTopObserver = null;
+        let isInitialLoad = true;
+
+        function competitionTitleText() {
+            const cm = window.competitionManager;
+            const dates = cm.getActiveDateRange();
+            return dates ? `${cm.getCompetitionName()} · ${dates}` : cm.getCompetitionName();
+        }
+
+        async function shouldLandOnResults() {
+            const params = new URLSearchParams(window.location.search);
+            if (params.has('search') || params.has('schedule')) return false;
+            const cm = window.competitionManager;
+            const latest = cm.getMostRecent();
+            // Only when the visitor is looking at that competition — never yank
+            // someone who deliberately picked an older one.
+            if (!latest || cm.getActive()?.id !== latest.id) return false;
+            const flag = 'danceLandedOnResults';
+            try {
+                if (sessionStorage.getItem(flag) === '1') return false;
+                if (!(await cm.mostRecentHasResults())) return false;
+                sessionStorage.setItem(flag, '1');
+                return true;
+            } catch (e) {
+                return false; // no sessionStorage → no loop guard → don't redirect
+            }
+        }
 
         function isIPad() {
             const ua = navigator.userAgent || '';
@@ -2679,8 +2724,19 @@
                     await window.competitionManager.load();
                 }
 
-                // Update UI with current competition name
-                document.getElementById('competitionTitle').textContent = window.competitionManager.getCompetitionName();
+                // Landing redirect: once per browser session, a plain visit (no deep
+                // link, not coming back from results.html) goes straight to Results
+                // when the most recent competition has already been scored.
+                if (isInitialLoad) {
+                    isInitialLoad = false;
+                    if (await shouldLandOnResults()) {
+                        window.location.replace('results.html');
+                        return;
+                    }
+                }
+
+                // Update UI with current competition name + dates
+                document.getElementById('competitionTitle').textContent = competitionTitleText();
                 window.competitionManager.renderSelector('competitionSelector');
                 syncCompetitionDates();
 
@@ -2759,9 +2815,9 @@
             const list = document.getElementById('participantList');
             list.innerHTML = '';
 
-            const filtered = sortedParticipants.filter(name =>
+            const filtered = Favorites.pinFirst(sortedParticipants.filter(name =>
                 participantMatchesFilter(name, filter)
-            );
+            ));
 
             // Track search events
             if (filter.trim().length > 0) {
@@ -2774,15 +2830,38 @@
             filtered.forEach(name => {
                 const entryCount = participantsData[name].entries.length;
                 const item = document.createElement('li');
-                item.className = 'participant-item';
+                item.className = 'participant-item' + (Favorites.has(name) ? ' is-favorite' : '');
+                item.dataset.name = name;
                 item.innerHTML = `
-                    <span>${name}</span>
-                    <span class="participant-count">${entryCount}</span>
+                    <span class="participant-name">${name}</span>
+                    <span class="participant-meta">
+                        <span class="participant-count">${entryCount}</span>
+                        ${Favorites.starHtml(name)}
+                    </span>
                 `;
                 item.onclick = () => selectParticipant(name, item);
                 list.appendChild(item);
             });
         }
+
+        // Star clicked anywhere (list row or person header): re-pin the list,
+        // keeping the current search and the highlighted row, and refresh the
+        // header star in place.
+        window.onFavoriteToggle = function (name) {
+            const on = Favorites.toggle(name);
+            trackEvent('favorite_toggled', { competitor_name: name, favorite: on });
+            const activeName = document.querySelector('.participant-list .participant-item.active')?.dataset.name;
+            displayParticipants(document.getElementById('searchInput').value);
+            if (activeName) {
+                document.querySelectorAll('.participant-list .participant-item')
+                    .forEach(el => el.classList.toggle('active', el.dataset.name === activeName));
+            }
+            document.querySelectorAll('.person-name[data-name]').forEach(header => {
+                if (header.dataset.name !== name) return;
+                const btn = header.querySelector('.fav-star');
+                if (btn) btn.outerHTML = Favorites.starHtml(name);
+            });
+        };
 
         function getRecentlyViewedKey() {
             const compId = window.competitionManager.getActive()?.id || 'default';
@@ -2898,7 +2977,7 @@
             let html = `
                 <div id="desktopCountdown" class="participant-countdown-bar"></div>
                 <div class="person-header">
-                    <div class="person-name">${name}</div>
+                    <div class="person-name" data-name="${escapeAttr(name)}">${name} ${Favorites.starHtml(name)}</div>
                     <div class="stats-grid">
                         <div class="stat-box">
                             <div class="stat-value">${data.entries.length}</div>

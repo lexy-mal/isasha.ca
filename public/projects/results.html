@@ -232,6 +232,15 @@
             color: var(--accent);
         }
         .name-link:hover { text-decoration: underline; }
+        .leaderboard-table .fav-col { width: 32px; text-align: center; padding-left: 6px; padding-right: 0; }
+        .leaderboard-table tr.is-favorite td { background: color-mix(in srgb, var(--gold) 8%, transparent); }
+        .leaderboard-table tr.fav-divider td { border-bottom: 2px solid var(--gold); }
+        .fav-star {
+            background: none; border: none; padding: 2px 4px; font-size: 1.1em; line-height: 1;
+            cursor: pointer; color: var(--text-secondary); opacity: 0.5;
+        }
+        .fav-star:hover { opacity: 1; }
+        .fav-star.on { color: var(--gold); opacity: 1; }
         .leaderboard-table tr.lb-highlight td {
             background: var(--accent-dim);
         }
@@ -261,7 +270,7 @@
             <div id="competitionSelector"></div>
         </div>
         <div class="nav-links">
-            <a href="com.html">← Schedule &amp; Participants</a>
+            <a href="com.html?schedule=1">← Schedule &amp; Participants</a>
             <a href="judging-audit.html">⚖️ Judging Audit (National 2026)</a>
         </div>
     </div>
@@ -335,7 +344,9 @@
                 }
 
                 const compName = window.competitionManager.getCompetitionName();
-                document.getElementById('competitionTitle').textContent = compName;
+                const compDates = window.competitionManager.getActiveDateRange();
+                document.getElementById('competitionTitle').textContent =
+                    compDates ? `${compName} · ${compDates}` : compName;
                 document.title = `${compName} — Results`;
                 window.competitionManager.renderSelector('competitionSelector');
 
@@ -415,11 +426,17 @@
             }
 
             sortLeaderboard(rows, lbSortCol, lbSortAsc);
+            // Favorites float above the medal ranking but keep the active sort
+            // among themselves; rank numbers stay the true medal rank.
+            rows.forEach((r, i) => { r.rank = i + 1; });
+            const pinned = Favorites.pinFirst(rows, r => r.name);
+            const favCount = pinned.filter(r => Favorites.has(r.name)).length;
 
             let html = `
             <table class="leaderboard-table">
                 <thead>
                     <tr>
+                        <th class="fav-col" title="Favorites">★</th>
                         <th class="rank-col">#</th>
                         <th>Competitor</th>
                         <th class="${lbSortCol==='gold'?'sorted':''}" onclick="resortLb('gold')">🥇 Gold ${lbSortCol==='gold'?'↓':''}</th>
@@ -431,9 +448,12 @@
                 </thead>
                 <tbody>
             `;
-            rows.forEach((r, i) => {
-                html += `<tr data-name="${r.name.replace(/"/g, '&quot;')}">
-                    <td class="rank-col">${i+1}</td>
+            pinned.forEach((r, i) => {
+                const fav = i < favCount;
+                const cls = [fav ? 'is-favorite' : '', fav && i === favCount - 1 && favCount < pinned.length ? 'fav-divider' : ''].filter(Boolean).join(' ');
+                html += `<tr data-name="${r.name.replace(/"/g, '&quot;')}"${cls ? ` class="${cls}"` : ''}>
+                    <td class="fav-col">${Favorites.starHtml(r.name)}</td>
+                    <td class="rank-col">${r.rank}</td>
                     <td><span class="name-link" onclick="goToDancePage('${r.name}')">${formatName(r.name)}</span></td>
                     <td style="text-align:center;color:var(--gold);font-weight:600;">${r.gold || '–'}</td>
                     <td style="text-align:center;color:var(--silver);font-weight:600;">${r.silver || '–'}</td>
@@ -485,6 +505,12 @@
                 return 0;
             });
         }
+
+        window.onFavoriteToggle = function (name) {
+            const on = Favorites.toggle(name);
+            if (typeof gtag !== 'undefined') gtag('event', 'favorite_toggled', { competitor_name: name, favorite: on });
+            buildLeaderboard();
+        };
 
         function resortLb(col) {
             if (lbSortCol === col) lbSortAsc = !lbSortAsc;

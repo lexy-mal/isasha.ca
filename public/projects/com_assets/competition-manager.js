@@ -67,6 +67,59 @@ class CompetitionManager {
     return `/projects/com_assets/${this.activeCompetition.id}/${filename}`;
   }
 
+  // 'YYYY-MM-DD' parsed as a LOCAL date: new Date('2026-11-28') is UTC midnight,
+  // which renders as Nov 27 anywhere west of Greenwich.
+  static parseDate(str) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str || '');
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+
+  // "Nov 28–29, 2026", "Aug 27 – Sep 2, 2026", "Dec 30, 2026 – Jan 2, 2027", "Jun 12, 2026"
+  static formatDateRange(start, end) {
+    const s = CompetitionManager.parseDate(start);
+    const e = CompetitionManager.parseDate(end) || s;
+    if (!s) return '';
+    const mon = d => d.toLocaleDateString('en-US', { month: 'short' });
+    if (s.getTime() === e.getTime()) return `${mon(s)} ${s.getDate()}, ${s.getFullYear()}`;
+    if (s.getFullYear() !== e.getFullYear()) {
+      return `${mon(s)} ${s.getDate()}, ${s.getFullYear()} – ${mon(e)} ${e.getDate()}, ${e.getFullYear()}`;
+    }
+    if (s.getMonth() === e.getMonth()) return `${mon(s)} ${s.getDate()}–${e.getDate()}, ${s.getFullYear()}`;
+    return `${mon(s)} ${s.getDate()} – ${mon(e)} ${e.getDate()}, ${s.getFullYear()}`;
+  }
+
+  getActiveDateRange() {
+    const c = this.activeCompetition;
+    return c ? CompetitionManager.formatDateRange(c.startDate, c.endDate) : '';
+  }
+
+  // Competition with the latest startDate (ties/undated fall back to list order).
+  getMostRecent() {
+    let best = null;
+    for (const c of this.competitions) {
+      if (!best || (c.startDate || '') > (best.startDate || '')) best = c;
+    }
+    return best;
+  }
+
+  // True when the most recent competition already has published results — i.e.
+  // nothing newer is still waiting to be danced. Probes the file rather than
+  // trusting `hasResults`, because the daily scrape adds results without touching
+  // competitions.json. Static hosts answer missing files with a 200 HTML fallback,
+  // so content-type is the real existence check.
+  async mostRecentHasResults() {
+    const latest = this.getMostRecent();
+    if (!latest) return false;
+    try {
+      const res = await fetch(`/projects/com_assets/${latest.id}/person_results.json`);
+      if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) return false;
+      const data = await res.json();
+      return Object.keys(data || {}).length > 0;
+    } catch (e) {
+      return false;
+    }
+  }
+
   getCompetitionName() {
     return this.activeCompetition?.name || 'Dance Competition';
   }
@@ -81,7 +134,8 @@ class CompetitionManager {
     this.competitions.forEach(comp => {
       const selected = comp.id === (this.activeCompetition?.id) ? 'selected' : '';
       const archived = comp.archived ? ' (archive)' : '';
-      html += `<option value="${comp.id}" ${selected}>${comp.name}${archived}</option>`;
+      const dates = CompetitionManager.formatDateRange(comp.startDate, comp.endDate);
+      html += `<option value="${comp.id}" ${selected}>${comp.name}${dates ? ' · ' + dates : ''}${archived}</option>`;
     });
 
     html += '</select>';
@@ -106,6 +160,45 @@ class CompetitionManager {
     }
   }
 }
+
+/**
+ * Favorite competitors, shared by com.html and results.html. Keyed by name and
+ * NOT per competition: the same dancers show up across competitions, so a
+ * favorite made at one should stay pinned at the next.
+ */
+const Favorites = {
+  key: 'danceFavoriteCompetitors',
+  _cache: null,
+  all() {
+    if (this._cache) return this._cache;
+    let list = [];
+    try { list = JSON.parse(localStorage.getItem(this.key) || '[]'); } catch (e) { /* private mode */ }
+    this._cache = new Set(Array.isArray(list) ? list : []);
+    return this._cache;
+  },
+  has(name) { return this.all().has(name); },
+  toggle(name) {
+    const set = this.all();
+    if (set.has(name)) set.delete(name); else set.add(name);
+    try { localStorage.setItem(this.key, JSON.stringify([...set])); } catch (e) { /* session-only */ }
+    return set.has(name);
+  },
+  // Stable partition: favorites first, each group keeping the caller's order —
+  // so pinning never fights the active sort (alphabetical, medals, …).
+  pinFirst(items, nameOf = x => x) {
+    const fav = [], rest = [];
+    for (const it of items) (this.has(nameOf(it)) ? fav : rest).push(it);
+    return fav.concat(rest);
+  },
+  starHtml(name, extraClass = '') {
+    const on = this.has(name);
+    const safe = String(name).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+    return `<button type="button" class="fav-star${on ? ' on' : ''}${extraClass ? ' ' + extraClass : ''}" ` +
+      `title="${on ? 'Remove from favorites' : 'Add to favorites'}" aria-pressed="${on}" ` +
+      `onclick="event.stopPropagation(); window.onFavoriteToggle && window.onFavoriteToggle('${safe}')">${on ? '★' : '☆'}</button>`;
+  },
+};
+window.Favorites = Favorites;
 
 // Global instance
 window.competitionManager = new CompetitionManager();
