@@ -223,6 +223,11 @@
             opacity: 0.55;
         }
         .fav-star:hover { opacity: 1; }
+        /* Dated competition labels are long; never let the picker push the page wide. */
+        #competitionSelect { max-width: 100%; text-overflow: ellipsis; }
+        .fav-card { flex-direction: column; align-items: stretch !important; gap: 3px; padding: 8px !important; }
+        .fav-card .fav-card-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+        .fav-card .fav-card-meta { font-size: 0.78em; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .fav-star.on { color: var(--gold, #f5c542); opacity: 1; }
         .person-name .fav-star { font-size: 0.8em; vertical-align: middle; }
         .person-name .fav-star.on, .participant-item .fav-star.on { color: var(--gold, #f5c542); }
@@ -1181,8 +1186,8 @@
         <header>
             <div class="subtitle" id="competitionTitle">Dance Competition</div>
             <h1>Event Competitors</h1>
-            <div style="margin-top:8px;display:flex;gap:12px;align-items:center;justify-content:center;">
-                <div id="competitionSelector"></div>
+            <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;">
+                <div id="competitionSelector" style="max-width:100%;"></div>
                 <a href="results.html" style="font-size:0.75em;color:var(--accent);text-decoration:none;opacity:0.8;">🏆 View Results →</a>
                 <a href="scrape-log.html" title="Scrape history" style="font-size:0.9em;color:var(--text-secondary);text-decoration:none;opacity:0.5;">📋</a>
             </div>
@@ -1205,6 +1210,9 @@
 
         <div class="main-content" id="main-content">
             <div class="sidebar">
+                <div class="sidebar-header">★ Favorites</div>
+                <div id="favoritesContainer" style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--bg-tertiary);"></div>
+
                 <div class="sidebar-header">Recently Viewed</div>
                 <div id="recentlyViewedContainer" style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--bg-tertiary);"></div>
 
@@ -2586,6 +2594,7 @@
                 const uniqueHeats = new Set(heatEventsData.map(e => e.heat)).size;
                 document.getElementById('totalHeats').textContent = uniqueHeats;
 
+                displayFavoritesSection();
                 displayRecentlyViewed();
                 displayParticipants();
                 document.getElementById('contentDisplay').innerHTML = getHomeStats();
@@ -2648,6 +2657,7 @@
         window.onFavoriteToggle = function (name) {
             const on = Favorites.toggle(name);
             trackEvent('favorite_toggled', { competitor_name: name, favorite: on });
+            displayFavoritesSection();
             const activeName = document.querySelector('.participant-list .participant-item.active')?.dataset.name;
             displayParticipants(document.getElementById('searchInput').value);
             if (activeName) {
@@ -2660,6 +2670,48 @@
                 if (btn) btn.outerHTML = Favorites.starHtml(name);
             });
         };
+
+        // Favorites are global (see Favorites in competition-manager.js); this
+        // shows the ones entered in the current competition, each with what
+        // matters right now: medals once results exist, else their next heat.
+        function favoriteStatusLine(name) {
+            const data = participantsData[name];
+            const stats = getPersonResultStats(name);
+            if (stats) {
+                const medals = [['🥇', stats.gold], ['🥈', stats.silver], ['🥉', stats.bronze]]
+                    .filter(([, n]) => n).map(([m, n]) => `${m}${n}`).join(' ');
+                return `${medals || 'No medals'} · ${stats.finals} final${stats.finals === 1 ? '' : 's'}`;
+            }
+            const next = getNextHeatForPerson(data);
+            if (next) return `🕐 ${next.heat} · ${next.originalTime}`;
+            const n = data?.entries.length || 0;
+            return `${n} event${n === 1 ? '' : 's'}`;
+        }
+
+        function displayFavoritesSection() {
+            const container = document.getElementById('favoritesContainer');
+            if (!container) return;
+            const hint = text => `<div style="font-size: 0.85em; color: var(--text-secondary); padding: 8px 0;">${text}</div>`;
+            if (Favorites.all().size === 0) {
+                container.innerHTML = hint('Tap ☆ next to a name to pin them here.');
+                return;
+            }
+            const names = sortedParticipants.filter(n => Favorites.has(n));
+            if (!names.length) {
+                container.innerHTML = hint('None of your favorites are in this competition.');
+                return;
+            }
+            container.innerHTML = '<ul style="list-style: none; display: flex; flex-direction: column; gap: 4px;">' +
+                names.map(name => `
+                    <li class="participant-item fav-card is-favorite" onclick="searchAndSelect('${onclickArg(name)}', 'favorites')">
+                        <div class="fav-card-top">
+                            <span class="participant-name">${escapeAttr(name)}</span>
+                            ${Favorites.starHtml(name)}
+                        </div>
+                        <div class="fav-card-meta">${escapeAttr(favoriteStatusLine(name))}</div>
+                    </li>`).join('') +
+                '</ul>';
+        }
 
         function getRecentlyViewedKey() {
             const compId = window.competitionManager.getActive()?.id || 'default';
@@ -3524,7 +3576,9 @@
             document.getElementById('searchInput').value = resolved;
             displayParticipants(resolved);
             setTimeout(() => {
-                const items = Array.from(document.querySelectorAll('.participant-item'));
+                // Scope to the main list: Favorites / Recently Viewed rows share
+                // the .participant-item class and would otherwise match first.
+                const items = Array.from(document.querySelectorAll('#participantList .participant-item'));
                 const item = items.find(el => {
                     // Get the span text (first child)
                     const span = el.querySelector('span');
