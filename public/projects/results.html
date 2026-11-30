@@ -14,6 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Results</title>
     <script src="com_assets/competition-manager.js"></script>
+    <script src="com_assets/event-taxonomy.js"></script>
     <style>
         /* ── Design tokens (match com.html) ── */
         :root {
@@ -268,6 +269,10 @@
             .leaderboard-table .rank-col { width: 26px; }
             .leaderboard-table .fav-col { width: 26px; padding: 0; }
             .leaderboard-table .name-link { overflow-wrap: anywhere; }
+            .leaderboard-table tr.lb-detail td { padding: 4px 6px 12px; }
+            .lb-toggle { flex: 1 1 calc(50% - 4px); }
+            /* three dropdowns share one row; long age labels truncate */
+            .lb-filters select { flex: 1 1 0; min-width: 0; padding: 7px 4px; }
             .th-long { display: none; }
             .th-short { display: inline; }
 
@@ -281,6 +286,56 @@
             font-size: 0.85em;
             margin-bottom: 2px;
         }
+
+        /* ── Leaderboard filters ── */
+        .lb-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .lb-filters select, .lb-toggle {
+            padding: 7px 10px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--bg-tertiary);
+            border-radius: 4px;
+            color: var(--text-primary);
+            font-size: 0.85em;
+            max-width: 100%;
+        }
+        .lb-filters select.active { border-color: var(--accent); color: var(--accent); }
+        .lb-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
+        .lb-toggle input { accent-color: var(--accent); }
+        .lb-toggle.on { border-color: var(--accent); color: var(--accent); }
+        .lb-summary {
+            font-size: 0.8em;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+        .lb-summary button {
+            background: none; border: none; color: var(--accent); cursor: pointer;
+            font-size: 1em; padding: 0; text-decoration: underline;
+        }
+
+        /* overflow-x: clip (unlike auto) is not a scroll container, so the
+           sticky header still sticks to the page while scrolling. */
+        .table-clip { overflow-x: clip; }
+        .leaderboard-table thead th { position: sticky; top: 0; z-index: 2; }
+        .leaderboard-table tbody tr[data-name] { cursor: pointer; }
+        .leaderboard-table tr.expanded td { background: var(--bg-secondary); }
+        .leaderboard-table tr.lb-detail td { background: var(--bg-secondary); padding: 4px 12px 14px; cursor: default; }
+        .lb-detail-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+        .lb-detail-list li {
+            display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
+            font-size: 0.85em; padding: 6px 0; border-bottom: 1px solid var(--bg-tertiary);
+        }
+        .lb-detail-list .ev { min-width: 0; }
+        .lb-detail-list .ev .heat { color: var(--text-secondary); margin-right: 6px; white-space: nowrap; }
+        .lb-detail-list .res { white-space: nowrap; font-weight: 600; text-align: right; }
+        .of-field { display: block; font-size: 0.78em; font-weight: 400; color: var(--text-secondary); }
+        .lb-detail-foot { margin-top: 10px; font-size: 0.85em; }
+        .lb-detail-foot a { color: var(--accent); text-decoration: none; }
 
         .empty-state {
             text-align: center;
@@ -308,7 +363,7 @@
         </div>
         <div class="nav-links">
             <a href="com.html?schedule=1">← Schedule &amp; Participants</a>
-            <a href="judging-audit.html">⚖️ Judging Audit (National 2026)</a>
+            <a href="judging-audit.html" id="judgingAuditLink" style="display:none;">⚖️ Judging Audit</a>
         </div>
     </div>
 
@@ -323,6 +378,20 @@
                 <input type="text" id="lbSearch" placeholder="Search competitor…" autocomplete="off"
                     oninput="onLbSearch(this.value)" onfocus="onLbSearch(this.value)">
                 <div class="search-dropdown" id="lbDropdown"></div>
+            </div>
+            <div id="lbControls" style="display:none;">
+                <div class="lb-filters">
+                    <label class="lb-toggle" id="contestedToggle" title="Ignore heats where the couple was the only entry — those 'wins' had no opponent">
+                        <input type="checkbox" id="contestedOnly" onchange="setLbFilter('contested', this.checked)"> Contested only
+                    </label>
+                    <label class="lb-toggle" id="favOnlyToggle">
+                        <input type="checkbox" id="favOnly" onchange="setLbFilter('favOnly', this.checked)"> ★ Favorites
+                    </label>
+                    <select id="filterStyle" onchange="setLbFilter('style', this.value)"></select>
+                    <select id="filterLevel" onchange="setLbFilter('level', this.value)"></select>
+                    <select id="filterAge" onchange="setLbFilter('age', this.value)"></select>
+                </div>
+                <div class="lb-summary" id="lbSummary"></div>
             </div>
             <div id="leaderboardContent">
                 <div class="loading" id="leaderboardLoading">Loading results…</div>
@@ -347,6 +416,24 @@
         let selectedPeople = [];
         let lbSortCol = 'gold';
         let lbSortAsc = false;
+        // key "Heat N|Event" -> { field, roundCouples: { 'Final'|'Semi-final'|…: couples } }
+        let heatFields = {};
+        let expandedName = null;
+        const LB_CONTESTED_KEY = 'danceLbContestedOnly';
+        const lbFilters = { contested: readContestedPref(), favOnly: false, style: '', level: '', age: '' };
+
+        function readContestedPref() {
+            try { return localStorage.getItem(LB_CONTESTED_KEY) !== '0'; } catch (e) { return true; }
+        }
+
+        // Safe single-quoted JS string inside a double-quoted onclick attribute.
+        function jsArg(value) {
+            return String(value).replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+        function escapeHtml(value) {
+            return String(value == null ? '' : value)
+                .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
 
         // Mirrors com.html's readJson(): static hosts serve a 200 + HTML SPA
         // fallback for missing files, so content-type is the only reliable
@@ -373,6 +460,10 @@
             document.getElementById('lbSearch').value = '';
             document.getElementById('lbDropdown').classList.remove('open');
             document.getElementById('leaderboardContent').innerHTML = '<div class="loading" id="leaderboardLoading">Loading results…</div>';
+            document.getElementById('lbControls').style.display = 'none';
+            heatFields = {};
+            expandedName = null;
+            lbFilters.style = lbFilters.level = lbFilters.age = '';
             document.getElementById('h2hTable').innerHTML = '<div class="empty-state">Add two or more competitors above to compare.</div>';
 
             try {
@@ -386,6 +477,10 @@
                 document.getElementById('competitionDates').textContent = compDates ? `${compDates} · ` : '';
                 document.title = `${compName} — Results`;
                 window.competitionManager.renderSelector('competitionSelector');
+                const auditUrl = window.competitionManager.getActive()?.judgingAuditUrl;
+                const auditLink = document.getElementById('judgingAuditLink');
+                auditLink.style.display = auditUrl ? '' : 'none';
+                if (auditUrl) auditLink.href = auditUrl;
 
                 const [rRes, prRes] = await Promise.all([
                     fetch(window.competitionManager.getDataPath('results.json')),
@@ -401,7 +496,10 @@
                     return;
                 }
 
+                heatFields = computeHeatFields(resultsData);
+                buildFilterOptions();
                 document.getElementById('lbSearchBox').style.display = '';
+                document.getElementById('lbControls').style.display = '';
                 buildLeaderboard();
             } catch (e) {
                 document.getElementById('leaderboardContent').innerHTML =
@@ -445,70 +543,226 @@
             return medal ? `${medal} ${n}${sfx}` : `${n}${sfx}`;
         }
 
+        // ── Field sizes ────────────────────────────────────────────────────
+        // 75% of Toronto 2026 heats had a single couple, so a raw medal count is
+        // mostly an entry count. Field size per heat lets the leaderboard drop
+        // uncontested heats and count how many couples someone actually beat.
+        function computeHeatFields(results) {
+            const out = {};
+            for (const [key, h] of Object.entries(results)) {
+                const finalRows = (h.finalSummary && h.finalSummary.length)
+                    || (h.dances && h.dances[0] && h.dances[0].rows.length) || 0;
+                const rounds = h.rounds || [];
+                const finalRound = rounds.find(r => !r.round) || { personIds: h.personIds || [] };
+                // personIds lists people, not couples: derive people-per-entry from the
+                // final (2 for couples, 1 for solos) to convert earlier rounds.
+                const perEntry = finalRows ? Math.max(1, Math.round(finalRound.personIds.length / finalRows)) : 1;
+                const roundCouples = {};
+                let field = finalRows;
+                for (const r of rounds) {
+                    const n = Math.round(r.personIds.length / perEntry);
+                    roundCouples[r.round || 'Final'] = n;
+                    field = Math.max(field, n);
+                }
+                out[key] = { field, roundCouples };
+            }
+            return out;
+        }
+
+        function entryField(e) {
+            return heatFields[`${e.heat}|${e.event}`] || { field: 0, roundCouples: {} };
+        }
+
+        // Couples finishing behind this entry: everyone below them in the final,
+        // plus everyone knocked out in an earlier round than they were.
+        function entryBeaten(e) {
+            const { field, roundCouples } = entryField(e);
+            const p = parseInt(e.placement);
+            if (!isNaN(p)) return Math.max(0, field - p);
+            const reached = roundCouples[e.reachedRound];
+            return reached ? Math.max(0, field - reached) : 0;
+        }
+
+        // ── Filters ────────────────────────────────────────────────────────
+        function entryPassesFilters(e) {
+            if (lbFilters.contested && entryField(e).field < 2) return false;
+            if (lbFilters.style && getEventDanceStyle(e.event)?.code !== lbFilters.style) return false;
+            if (lbFilters.level && String(getEventSkillLevel(e.event)?.rank) !== lbFilters.level) return false;
+            if (lbFilters.age && getEventAgeCategory(e.event)?.code !== lbFilters.age) return false;
+            return true;
+        }
+
+        // Only offer options that occur in this competition's results.
+        function buildFilterOptions() {
+            const events = Object.values(resultsData).map(h => h.event);
+            const styles = new Map(), levels = new Map(), ages = new Map();
+            for (const ev of events) {
+                const st = getEventDanceStyle(ev); if (st) styles.set(st.code, st.label);
+                const lv = getEventSkillLevel(ev); if (lv) levels.set(String(lv.rank), lv.label);
+                const ag = getEventAgeCategory(ev); if (ag) ages.set(ag.code, ag);
+            }
+            const fill = (id, allLabel, entries) => {
+                const el = document.getElementById(id);
+                el.innerHTML = `<option value="">${allLabel}</option>` +
+                    entries.map(([v, l]) => `<option value="${escapeHtml(v)}">${escapeHtml(l)}</option>`).join('');
+                el.value = '';
+                el.classList.remove('active');
+                el.style.display = entries.length ? '' : 'none';
+            };
+            fill('filterStyle', 'All styles', [...styles].sort((a, b) => a[1].localeCompare(b[1])));
+            fill('filterLevel', 'All levels', [...levels].sort((a, b) => a[0] - b[0]));
+            fill('filterAge', 'All ages', [...ages]
+                .sort((a, b) => (a[1].minAge ?? 0) - (b[1].minAge ?? 0) || a[0].localeCompare(b[0]))
+                .map(([code, cat]) => [code, cat.label]));
+            document.getElementById('contestedOnly').checked = lbFilters.contested;
+            document.getElementById('favOnly').checked = lbFilters.favOnly;
+            syncToggleStyles();
+        }
+
+        function syncToggleStyles() {
+            document.getElementById('contestedToggle').classList.toggle('on', lbFilters.contested);
+            document.getElementById('favOnlyToggle').classList.toggle('on', lbFilters.favOnly);
+            for (const [id, key] of [['filterStyle', 'style'], ['filterLevel', 'level'], ['filterAge', 'age']]) {
+                document.getElementById(id).classList.toggle('active', !!lbFilters[key]);
+            }
+        }
+
+        function setLbFilter(key, value) {
+            lbFilters[key] = value;
+            if (key === 'contested') {
+                try { localStorage.setItem(LB_CONTESTED_KEY, value ? '1' : '0'); } catch (e) { /* session only */ }
+                document.getElementById('contestedOnly').checked = value;
+            }
+            if (key === 'favOnly') document.getElementById('favOnly').checked = value;
+            syncToggleStyles();
+            buildLeaderboard();
+        }
+
+        function updateLbSummary() {
+            const all = Object.values(heatFields);
+            const uncontested = all.filter(f => f.field < 2).length;
+            const parts = [];
+            if (lbFilters.contested) {
+                parts.push(`Counting heats with 2+ couples — ${uncontested.toLocaleString()} of ${all.length.toLocaleString()} heats had a single entry and are hidden. <button onclick="setLbFilter('contested', false)">Show all</button>`);
+            } else {
+                parts.push(`Counting all ${all.length.toLocaleString()} heats, including ${uncontested.toLocaleString()} with a single entry. <button onclick="setLbFilter('contested', true)">Contested only</button>`);
+            }
+            document.getElementById('lbSummary').innerHTML = parts.join(' ');
+        }
+
         // ── Leaderboard ────────────────────────────────────────────────────
         function buildLeaderboard() {
+            updateLbSummary();
             const rows = [];
-            for (const [name, entries] of Object.entries(personResultsData)) {
-                // entries now include events a competitor danced but was eliminated in
-                // (placement ''), so count placed events separately from events entered.
-                let gold = 0, silver = 0, bronze = 0, top5 = 0, total = entries.length;
+            for (const [name, allEntries] of Object.entries(personResultsData)) {
+                if (lbFilters.favOnly && !Favorites.has(name)) continue;
+                // entries include events danced but eliminated in (placement '').
+                const entries = allEntries.filter(entryPassesFilters);
+                if (!entries.length) continue;
+                let gold = 0, silver = 0, bronze = 0, beaten = 0;
                 for (const e of entries) {
                     const p = parseInt(e.placement);
                     if (p === 1) gold++;
                     else if (p === 2) silver++;
                     else if (p === 3) bronze++;
-                    if (p <= 5) top5++;
+                    beaten += entryBeaten(e);
                 }
-                rows.push({ name, gold, silver, bronze, top5, total });
+                rows.push({ name, gold, silver, bronze, beaten, total: entries.length });
+            }
+
+            if (!rows.length) {
+                const why = lbFilters.favOnly && Favorites.all().size === 0
+                    ? 'No favorites yet — tap ☆ next to a competitor to add one.'
+                    : 'No results match these filters.';
+                document.getElementById('leaderboardContent').innerHTML = `<div class="empty-state">${why}</div>`;
+                return;
             }
 
             sortLeaderboard(rows, lbSortCol, lbSortAsc);
-            // Favorites float above the medal ranking but keep the active sort
-            // among themselves; rank numbers stay the true medal rank.
+            // Favorites float above the ranking but keep the active sort among
+            // themselves; rank numbers stay the true rank.
             rows.forEach((r, i) => { r.rank = i + 1; });
             const pinned = Favorites.pinFirst(rows, r => r.name);
-            const favCount = pinned.filter(r => Favorites.has(r.name)).length;
+            const favCount = lbFilters.favOnly ? 0 : pinned.filter(r => Favorites.has(r.name)).length;
 
+            const th = (col, title, long, short) => {
+                const arrow = lbSortCol === col ? (lbSortAsc ? '↑' : '↓') : '';
+                return `<th class="${lbSortCol === col ? 'sorted' : ''}" onclick="resortLb('${col}')" title="${title}">${long}${short ? `<span class="th-short">${short}</span>` : ''} ${arrow}</th>`;
+            };
             let html = `
-            <div class="table-scroll"><table class="leaderboard-table">
+            <div class="table-clip"><table class="leaderboard-table">
                 <thead>
                     <tr>
                         <th class="fav-col" title="Favorites">★</th>
                         <th class="rank-col">#</th>
                         <th><span class="th-long">Competitor</span><span class="th-short">Name</span></th>
-                        <th class="${lbSortCol==='gold'?'sorted':''}" onclick="resortLb('gold')" title="Gold">🥇<span class="th-long"> Gold</span> ${lbSortCol==='gold'?'↓':''}</th>
-                        <th class="${lbSortCol==='silver'?'sorted':''}" onclick="resortLb('silver')" title="Silver">🥈<span class="th-long"> Silver</span> ${lbSortCol==='silver'?'↓':''}</th>
-                        <th class="${lbSortCol==='bronze'?'sorted':''}" onclick="resortLb('bronze')" title="Bronze">🥉<span class="th-long"> Bronze</span> ${lbSortCol==='bronze'?'↓':''}</th>
-                        <th class="${lbSortCol==='top5'?'sorted':''}" onclick="resortLb('top5')" title="Top 5 finishes">Top<span class="th-long"> </span>5 ${lbSortCol==='top5'?'↓':''}</th>
-                        <th class="${lbSortCol==='total'?'sorted':''}" onclick="resortLb('total')" title="Events danced"><span class="th-long">Events</span><span class="th-short">Evts</span> ${lbSortCol==='total'?'↓':''}</th>
+                        ${th('gold', 'Gold', '🥇<span class="th-long"> Gold</span>')}
+                        ${th('silver', 'Silver', '🥈<span class="th-long"> Silver</span>')}
+                        ${th('bronze', 'Bronze', '🥉<span class="th-long"> Bronze</span>')}
+                        ${th('beaten', 'Couples finished ahead of, incl. those knocked out in earlier rounds', '<span class="th-long">Beaten</span>', 'Beat')}
+                        ${th('total', 'Events counted', '<span class="th-long">Events</span>', 'Evts')}
                     </tr>
                 </thead>
                 <tbody>
             `;
             pinned.forEach((r, i) => {
                 const fav = i < favCount;
-                const cls = [fav ? 'is-favorite' : '', fav && i === favCount - 1 && favCount < pinned.length ? 'fav-divider' : ''].filter(Boolean).join(' ');
-                html += `<tr data-name="${r.name.replace(/"/g, '&quot;')}"${cls ? ` class="${cls}"` : ''}>
+                const isOpen = expandedName === r.name;
+                const cls = [
+                    fav ? 'is-favorite' : '',
+                    fav && i === favCount - 1 && favCount < pinned.length && !isOpen ? 'fav-divider' : '',
+                    isOpen ? 'expanded' : ''
+                ].filter(Boolean).join(' ');
+                html += `<tr data-name="${escapeHtml(r.name)}"${cls ? ` class="${cls}"` : ''} onclick="toggleLbRow('${jsArg(r.name)}')">
                     <td class="fav-col">${Favorites.starHtml(r.name)}</td>
                     <td class="rank-col">${r.rank}</td>
-                    <td><span class="name-link" onclick="goToDancePage('${r.name}')">${formatName(r.name)}</span></td>
+                    <td><span class="name-link">${escapeHtml(formatName(r.name))}</span></td>
                     <td style="text-align:center;color:var(--gold);font-weight:600;">${r.gold || '–'}</td>
                     <td style="text-align:center;color:var(--silver);font-weight:600;">${r.silver || '–'}</td>
                     <td style="text-align:center;color:var(--bronze);font-weight:600;">${r.bronze || '–'}</td>
-                    <td style="text-align:center;">${r.top5 || '–'}</td>
+                    <td style="text-align:center;">${r.beaten || '–'}</td>
                     <td style="text-align:center;color:var(--text-secondary);">${r.total}</td>
                 </tr>`;
+                if (isOpen) html += buildLbDetailRow(r.name, fav && i === favCount - 1 && favCount < pinned.length);
             });
             html += `</tbody></table></div>`;
 
             document.getElementById('leaderboardContent').innerHTML = html;
-            onLbSearch(document.getElementById('lbSearch').value);
+            onLbSearch(document.getElementById('lbSearch').value, { scroll: false });
+        }
+
+        function heatNumber(heat) {
+            return parseInt(String(heat).replace(/\D+/g, '')) || 0;
+        }
+
+        // Inline per-person breakdown — what used to need a trip to com.html.
+        function buildLbDetailRow(name, divider) {
+            const entries = (personResultsData[name] || []).filter(entryPassesFilters)
+                .sort((a, b) => heatNumber(a.heat) - heatNumber(b.heat));
+            const items = entries.map(e => {
+                const { field } = entryField(e);
+                const cls = placementClass(e.placement);
+                const color = { gold: 'var(--gold)', silver: 'var(--silver)', bronze: 'var(--bronze)' }[cls] || 'var(--text-primary)';
+                return `<li>
+                    <span class="ev"><span class="heat">${escapeHtml(e.heat)}</span>${escapeHtml(e.event)}</span>
+                    <span class="res" style="color:${color};">${placementDisplay(e.placement, e.reachedRound)}
+                        <span class="of-field">${field ? `of ${field}` : ''}</span></span>
+                </li>`;
+            }).join('');
+            return `<tr class="lb-detail${divider ? ' fav-divider' : ''}"><td colspan="8">
+                <ul class="lb-detail-list">${items}</ul>
+                <div class="lb-detail-foot"><a href="com.html?search=${encodeURIComponent(name)}">Schedule, partners &amp; scoresheets →</a></div>
+            </td></tr>`;
+        }
+
+        function toggleLbRow(name) {
+            expandedName = expandedName === name ? null : name;
+            buildLeaderboard();
         }
 
         // Typing highlights + scrolls to matches in place (rank/context stays
-        // visible); picking a dropdown result jumps straight to that
-        // competitor's page, like the head-to-head search box does.
-        function onLbSearch(query) {
+        // visible); picking a dropdown result opens that competitor's row.
+        function onLbSearch(query, { scroll = true } = {}) {
             const q = query.trim().toLowerCase();
             const rowsEls = document.querySelectorAll('#leaderboardContent tr[data-name]');
             let firstMatch = null;
@@ -518,28 +772,38 @@
                 tr.classList.toggle('lb-highlight', isMatch);
                 if (isMatch && !firstMatch) firstMatch = tr;
             });
-            if (firstMatch) firstMatch.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            if (scroll && firstMatch) firstMatch.scrollIntoView({ block: 'center', behavior: 'smooth' });
 
             const dd = document.getElementById('lbDropdown');
-            if (!q) { dd.classList.remove('open'); return; }
+            if (!q || !scroll) { dd.classList.remove('open'); return; }
             const matches = sortedNames
                 .filter(n => n.toLowerCase().includes(q) || formatName(n).toLowerCase().includes(q))
                 .slice(0, 20);
             if (!matches.length) { dd.classList.remove('open'); return; }
             dd.innerHTML = matches.map(n =>
-                `<div class="search-result-item" onclick="goToDancePage('${n}')">${formatName(n)}</div>`
+                `<div class="search-result-item" onclick="openLbRow('${jsArg(n)}')">${escapeHtml(formatName(n))}</div>`
             ).join('');
             dd.classList.add('open');
         }
 
+        // From search: open the row in place; if filters hide this person, fall
+        // back to their schedule page rather than doing nothing.
+        function openLbRow(name) {
+            document.getElementById('lbDropdown').classList.remove('open');
+            document.getElementById('lbSearch').value = '';
+            expandedName = name;
+            buildLeaderboard();
+            const tr = [...document.querySelectorAll('#leaderboardContent tr[data-name]')]
+                .find(el => el.getAttribute('data-name') === name);
+            if (tr) tr.scrollIntoView({ block: 'start', behavior: 'smooth' });
+            else goToDancePage(name);
+        }
+
         function sortLeaderboard(rows, col, asc) {
+            const tie = (a, b) => b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze || b.beaten - a.beaten || a.name.localeCompare(b.name);
             rows.sort((a, b) => {
-                if (col === 'gold')   return asc ? a.gold - b.gold : b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze;
-                if (col === 'silver') return asc ? a.silver - b.silver : b.silver - a.silver || b.gold - a.gold;
-                if (col === 'bronze') return asc ? a.bronze - b.bronze : b.bronze - a.bronze || b.silver - a.silver;
-                if (col === 'top5')   return asc ? a.top5 - b.top5 : b.top5 - a.top5;
-                if (col === 'total')  return asc ? a.total - b.total : b.total - a.total;
-                return 0;
+                const d = (b[col] ?? 0) - (a[col] ?? 0);
+                return (asc ? -d : d) || tie(a, b);
             });
         }
 
@@ -573,7 +837,7 @@
             if (!matches.length) { dd.classList.remove('open'); return; }
 
             dd.innerHTML = matches.map(n =>
-                `<div class="search-result-item" onclick="addPerson('${n}')">${formatName(n)}</div>`
+                `<div class="search-result-item" onclick="addPerson('${jsArg(n)}')">${escapeHtml(formatName(n))}</div>`
             ).join('');
             dd.classList.add('open');
         }
@@ -596,8 +860,8 @@
         function renderChips() {
             document.getElementById('selectedChips').innerHTML = selectedPeople.map(n => `
                 <div class="chip">
-                    ${formatName(n)}
-                    <button onclick="removePerson('${n}')">×</button>
+                    ${escapeHtml(formatName(n))}
+                    <button onclick="removePerson('${jsArg(n)}')">×</button>
                 </div>
             `).join('');
         }
@@ -609,19 +873,20 @@
                 return;
             }
 
-            // Collect all heat|event keys any selected person competed in; shared first
+            // Collect all heat|event keys any selected person competed in. Shared
+            // heats come first as one block, then the rest — each by heat number.
+            // (Sorting by heat number alone interleaved the two groups, repeating
+            // the section headers down the table.)
             const heatEventKey = e => `${e.heat}|${e.event}`;
             const heatSets = selectedPeople.map(n =>
                 new Set((personResultsData[n] || []).map(heatEventKey))
             );
-            const sharedHeats = [...heatSets[0]].filter(h => heatSets.every(s => s.has(h)));
+            const sharedHeats = new Set([...heatSets[0]].filter(h => heatSets.every(s => s.has(h))));
             const allHeats = [...new Set(selectedPeople.flatMap(n =>
                 (personResultsData[n] || []).map(heatEventKey)
-            ))].sort((a, b) => {
-                const na = parseInt(a.replace('Heat ', '')) || 0;
-                const nb = parseInt(b.replace('Heat ', '')) || 0;
-                return na - nb;
-            });
+            ))].sort((a, b) =>
+                (sharedHeats.has(b) - sharedHeats.has(a)) || heatNumber(a) - heatNumber(b)
+            );
 
             // Build lookup map
             const lookup = {};
@@ -637,12 +902,12 @@
                 <thead><tr>
                     <th class="heat-col">Heat</th>
                     <th>Event</th>
-                    ${selectedPeople.map(n => `<th>${formatName(n)}</th>`).join('')}
+                    ${selectedPeople.map(n => `<th>${escapeHtml(formatName(n))}</th>`).join('')}
                 </tr></thead><tbody>`;
 
             let lastSection = null;
             allHeats.forEach(heat => {
-                const isShared = sharedHeats.includes(heat);
+                const isShared = sharedHeats.has(heat);
                 const section = isShared ? 'shared' : 'other';
                 if (section !== lastSection) {
                     const label = isShared ? '⚔️ Shared Heats' : 'Other Heats';
@@ -659,7 +924,8 @@
                         const entry = lookup[heat]?.[n];
                         if (!entry) return `<td class="placement-cell dnc">–</td>`;
                         const cls = placementClass(entry.placement);
-                        return `<td class="placement-cell ${cls}">${placementDisplay(entry.placement, entry.reachedRound)}</td>`;
+                        const { field } = entryField(entry);
+                        return `<td class="placement-cell ${cls}">${placementDisplay(entry.placement, entry.reachedRound)}${field ? `<span class="of-field">of ${field}</span>` : ''}</td>`;
                     }).join('')}
                 </tr>`;
             });

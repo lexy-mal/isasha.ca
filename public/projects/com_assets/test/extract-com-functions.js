@@ -22,15 +22,18 @@ const path = require('path');
 const vm = require('vm');
 
 const COM_HTML_PATH = path.join(__dirname, '..', '..', 'com.html');
+// Event-name taxonomy lives in its own file (shared with results.html); com.html
+// loads it as a classic <script src>, so its declarations are globals there too.
+const TAXONOMY_PATH = path.join(__dirname, '..', 'event-taxonomy.js');
 
 function readAppScriptSource() {
   const html = fs.readFileSync(COM_HTML_PATH, 'utf8');
   const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-  const appScript = scripts.find(s => s.includes('AGE_CATEGORY_MAP'));
+  const appScript = scripts.find(s => s.includes('HOME_HEATS_FACETS'));
   if (!appScript) {
-    throw new Error('Could not find the app <script> block (expected one containing AGE_CATEGORY_MAP) in com.html');
+    throw new Error('Could not find the app <script> block (expected one containing HOME_HEATS_FACETS) in com.html');
   }
-  return appScript;
+  return fs.readFileSync(TAXONOMY_PATH, 'utf8') + '\n' + appScript;
 }
 
 const OPENERS = new Set(['{', '[', '(']);
