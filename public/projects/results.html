@@ -311,6 +311,11 @@
         .lb-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
         .lb-toggle input { accent-color: var(--accent); }
         .lb-toggle.on { border-color: var(--accent); color: var(--accent); }
+        .leaderboard-table td.solo-col { text-align: center; color: var(--text-secondary); font-weight: 600; }
+        .solo-tag {
+            font-size: 0.85em; padding: 0 5px; border-radius: 3px;
+            border: 1px solid var(--bg-tertiary); color: var(--text-secondary);
+        }
         .lb-summary {
             font-size: 0.8em;
             color: var(--text-secondary);
@@ -409,8 +414,8 @@
             </div>
             <div id="lbControls" style="display:none;">
                 <div class="lb-filters">
-                    <label class="lb-toggle" id="contestedToggle" title="Ignore heats where the couple was the only entry — those 'wins' had no opponent">
-                        <input type="checkbox" id="contestedOnly" onchange="setLbFilter('contested', this.checked)"> Contested only
+                    <label class="lb-toggle" id="soloToggle" title="Show wins in heats where the couple was the only entry, in their own Solo column">
+                        <input type="checkbox" id="showSolo" onchange="setLbFilter('solo', this.checked)"> Solo medals
                     </label>
                     <label class="lb-toggle" id="favOnlyToggle">
                         <input type="checkbox" id="favOnly" onchange="setLbFilter('favOnly', this.checked)"> ★ Favorites
@@ -450,11 +455,13 @@
         let participantsData = {};   // optional: partner per heat, to pair eliminated couples
         let heatEntrants = {};       // key -> { couples: Map(entryKey -> [names]), eliminated: { round: [names] } }
         const openHeats = new Set(); // `${person}|${heatKey}|${n}` panels kept open across re-renders
-        const LB_CONTESTED_KEY = 'danceLbContestedOnly';
-        const lbFilters = { contested: readContestedPref(), favOnly: false, style: '', level: '', age: '' };
+        const LB_SOLO_KEY = 'danceLbShowSolo';
+        // solo: also list single-entry heats, counted in a separate Solo column —
+        // gold/silver/bronze always mean a couple actually beat someone.
+        const lbFilters = { solo: readSoloPref(), favOnly: false, style: '', level: '', age: '' };
 
-        function readContestedPref() {
-            try { return localStorage.getItem(LB_CONTESTED_KEY) !== '0'; } catch (e) { return true; }
+        function readSoloPref() {
+            try { return localStorage.getItem(LB_SOLO_KEY) === '1'; } catch (e) { return false; }
         }
 
         // Safe single-quoted JS string inside a double-quoted onclick attribute.
@@ -621,8 +628,10 @@
         }
 
         // ── Filters ────────────────────────────────────────────────────────
+        function isSolo(e) { return entryField(e).field < 2; }
+
         function entryPassesFilters(e) {
-            if (lbFilters.contested && entryField(e).field < 2) return false;
+            if (!lbFilters.solo && isSolo(e)) return false;
             if (lbFilters.style && getEventDanceStyle(e.event)?.code !== lbFilters.style) return false;
             if (lbFilters.level && String(getEventSkillLevel(e.event)?.rank) !== lbFilters.level) return false;
             if (lbFilters.age && getEventAgeCategory(e.event)?.code !== lbFilters.age) return false;
@@ -651,13 +660,13 @@
             fill('filterAge', 'All ages', [...ages]
                 .sort((a, b) => (a[1].minAge ?? 0) - (b[1].minAge ?? 0) || a[0].localeCompare(b[0]))
                 .map(([code, cat]) => [code, cat.label]));
-            document.getElementById('contestedOnly').checked = lbFilters.contested;
+            document.getElementById('showSolo').checked = lbFilters.solo;
             document.getElementById('favOnly').checked = lbFilters.favOnly;
             syncToggleStyles();
         }
 
         function syncToggleStyles() {
-            document.getElementById('contestedToggle').classList.toggle('on', lbFilters.contested);
+            document.getElementById('soloToggle').classList.toggle('on', lbFilters.solo);
             document.getElementById('favOnlyToggle').classList.toggle('on', lbFilters.favOnly);
             for (const [id, key] of [['filterStyle', 'style'], ['filterLevel', 'level'], ['filterAge', 'age']]) {
                 document.getElementById(id).classList.toggle('active', !!lbFilters[key]);
@@ -666,9 +675,10 @@
 
         function setLbFilter(key, value) {
             lbFilters[key] = value;
-            if (key === 'contested') {
-                try { localStorage.setItem(LB_CONTESTED_KEY, value ? '1' : '0'); } catch (e) { /* session only */ }
-                document.getElementById('contestedOnly').checked = value;
+            if (key === 'solo') {
+                try { localStorage.setItem(LB_SOLO_KEY, value ? '1' : '0'); } catch (e) { /* session only */ }
+                document.getElementById('showSolo').checked = value;
+                if (!value && lbSortCol === 'solo') lbSortCol = 'gold';
             }
             if (key === 'favOnly') document.getElementById('favOnly').checked = value;
             syncToggleStyles();
@@ -679,10 +689,10 @@
             const all = Object.values(heatFields);
             const uncontested = all.filter(f => f.field < 2).length;
             const parts = [];
-            if (lbFilters.contested) {
-                parts.push(`Counting heats with 2+ couples — ${uncontested.toLocaleString()} of ${all.length.toLocaleString()} heats had a single entry and are hidden. <button onclick="setLbFilter('contested', false)">Show all</button>`);
+            if (!lbFilters.solo) {
+                parts.push(`Medals count heats with 2+ couples — ${uncontested.toLocaleString()} of ${all.length.toLocaleString()} heats had a single entry and are hidden. <button onclick="setLbFilter('solo', true)">Show solo medals</button>`);
             } else {
-                parts.push(`Counting all ${all.length.toLocaleString()} heats, including ${uncontested.toLocaleString()} with a single entry. <button onclick="setLbFilter('contested', true)">Contested only</button>`);
+                parts.push(`🥇🥈🥉 count heats with 2+ couples; <b>Solo</b> counts the ${uncontested.toLocaleString()} heats with a single entry. <button onclick="setLbFilter('solo', false)">Hide solo</button>`);
             }
             document.getElementById('lbSummary').innerHTML = parts.join(' ');
         }
@@ -696,15 +706,16 @@
                 // entries include events danced but eliminated in (placement '').
                 const entries = allEntries.filter(entryPassesFilters);
                 if (!entries.length) continue;
-                let gold = 0, silver = 0, bronze = 0, beaten = 0;
+                let gold = 0, silver = 0, bronze = 0, beaten = 0, solo = 0;
                 for (const e of entries) {
                     const p = parseInt(e.placement);
+                    if (isSolo(e)) { if (p >= 1 && p <= 3) solo++; continue; }
                     if (p === 1) gold++;
                     else if (p === 2) silver++;
                     else if (p === 3) bronze++;
                     beaten += entryBeaten(e);
                 }
-                rows.push({ name, gold, silver, bronze, beaten, total: entries.length });
+                rows.push({ name, gold, silver, bronze, solo, beaten, total: entries.length });
             }
 
             if (!rows.length) {
@@ -736,6 +747,7 @@
                         ${th('gold', 'Gold', '🥇<span class="th-long"> Gold</span>')}
                         ${th('silver', 'Silver', '🥈<span class="th-long"> Silver</span>')}
                         ${th('bronze', 'Bronze', '🥉<span class="th-long"> Bronze</span>')}
+                        ${lbFilters.solo ? th('solo', 'Wins in heats with a single entry — no opponent', '<span class="th-long">Solo</span>', 'Solo') : ''}
                         ${th('beaten', 'Couples finished ahead of, incl. those knocked out in earlier rounds', '<span class="th-long">Beaten</span>', 'Beat')}
                         ${th('total', 'Events counted', '<span class="th-long">Events</span>', 'Evts')}
                     </tr>
@@ -757,6 +769,7 @@
                     <td style="text-align:center;color:var(--gold);font-weight:600;">${r.gold || '–'}</td>
                     <td style="text-align:center;color:var(--silver);font-weight:600;">${r.silver || '–'}</td>
                     <td style="text-align:center;color:var(--bronze);font-weight:600;">${r.bronze || '–'}</td>
+                    ${lbFilters.solo ? `<td class="solo-col">${r.solo || '–'}</td>` : ''}
                     <td style="text-align:center;">${r.beaten || '–'}</td>
                     <td style="text-align:center;color:var(--text-secondary);">${r.total}</td>
                 </tr>`;
@@ -789,10 +802,10 @@
                 return `<li class="heat-row${open ? ' open' : ''}" data-panel="${escapeHtml(panelId)}" onclick="toggleHeatPanel(this)">
                     <span class="ev"><span class="heat">${escapeHtml(e.heat)}</span>${escapeHtml(e.event)}</span>
                     <span class="res" style="color:${color};">${placementDisplay(e.placement, e.reachedRound)}
-                        <span class="of-field">${field ? `of ${field}` : ''}</span></span>
+                        <span class="of-field">${field < 2 ? '<span class="solo-tag">solo</span>' : `of ${field}`}</span></span>
                 </li>${open ? heatPanelHtml(key, name, e) : ''}`;
             }).join('');
-            return `<tr class="lb-detail${divider ? ' fav-divider' : ''}"><td colspan="8">
+            return `<tr class="lb-detail${divider ? ' fav-divider' : ''}"><td colspan="${lbFilters.solo ? 9 : 8}">
                 <ul class="lb-detail-list">${items}</ul>
                 <div class="lb-detail-foot"><a href="com.html?search=${encodeURIComponent(name)}">Schedule, partners &amp; scoresheets →</a></div>
             </td></tr>`;
