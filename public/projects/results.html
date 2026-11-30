@@ -273,6 +273,9 @@
             .lb-toggle { flex: 1 1 calc(50% - 4px); }
             /* three dropdowns share one row; long age labels truncate */
             .lb-filters select { flex: 1 1 0; min-width: 0; padding: 7px 4px; }
+            .lb-detail-list li.heat-panel { padding-left: 0; }
+            .heat-table td { padding: 5px 3px; }
+            .heat-table .hp-num { display: none; }
             .th-long { display: none; }
             .th-short { display: inline; }
 
@@ -335,6 +338,31 @@
         .lb-detail-list .res { white-space: nowrap; font-weight: 600; text-align: right; }
         .of-field { display: block; font-size: 0.78em; font-weight: 400; color: var(--text-secondary); }
         .lb-detail-foot { margin-top: 10px; font-size: 0.85em; }
+
+        /* ── Heat drill-down (click a heat inside an expanded row) ── */
+        .lb-detail-list li.heat-row { cursor: pointer; }
+        .lb-detail-list li.heat-row:hover .ev { color: var(--accent); }
+        .lb-detail-list li.heat-row .ev::before {
+            content: '▸'; display: inline-block; width: 1em; color: var(--text-secondary);
+            transition: transform 0.15s;
+        }
+        .lb-detail-list li.heat-row.open .ev::before { transform: rotate(90deg); color: var(--accent); }
+        .lb-detail-list li.heat-panel { display: block; padding: 0 0 10px 1em; border-bottom: 1px solid var(--bg-tertiary); }
+        .heat-panel-title { font-size: 0.78em; color: var(--text-secondary); margin: 2px 0 6px; }
+        .heat-round-label {
+            font-size: 0.72em; text-transform: uppercase; letter-spacing: 0.08em;
+            color: var(--text-secondary); margin: 8px 0 4px; font-weight: 600;
+        }
+        .heat-table { width: 100%; border-collapse: collapse; font-size: 0.82em; }
+        .heat-table td { padding: 5px 6px; border-bottom: 1px solid var(--bg-tertiary); vertical-align: top; }
+        .heat-table .hp-place { width: 2.6em; font-weight: 700; white-space: nowrap; }
+        .heat-table .hp-num { width: 3em; color: var(--text-secondary); white-space: nowrap; }
+        .heat-table .hp-names { overflow-wrap: anywhere; }
+        .heat-table .hp-extra { color: var(--text-secondary); font-size: 0.9em; white-space: nowrap; text-align: right; }
+        .heat-table tr.hp-me td { background: var(--accent-dim); }
+        .heat-table tr.hp-fav .hp-names::after { content: ' ★'; color: var(--gold); }
+        .heat-table .hp-link { color: var(--text-primary); cursor: pointer; }
+        .heat-table .hp-link:hover { color: var(--accent); text-decoration: underline; }
         .lb-detail-foot a { color: var(--accent); text-decoration: none; }
 
         .empty-state {
@@ -419,6 +447,9 @@
         // key "Heat N|Event" -> { field, roundCouples: { 'Final'|'Semi-final'|…: couples } }
         let heatFields = {};
         let expandedName = null;
+        let participantsData = {};   // optional: partner per heat, to pair eliminated couples
+        let heatEntrants = {};       // key -> { couples: Map(entryKey -> [names]), eliminated: { round: [names] } }
+        const openHeats = new Set(); // `${person}|${heatKey}|${n}` panels kept open across re-renders
         const LB_CONTESTED_KEY = 'danceLbContestedOnly';
         const lbFilters = { contested: readContestedPref(), favOnly: false, style: '', level: '', age: '' };
 
@@ -462,6 +493,9 @@
             document.getElementById('leaderboardContent').innerHTML = '<div class="loading" id="leaderboardLoading">Loading results…</div>';
             document.getElementById('lbControls').style.display = 'none';
             heatFields = {};
+            heatEntrants = {};
+            participantsData = {};
+            openHeats.clear();
             expandedName = null;
             lbFilters.style = lbFilters.level = lbFilters.age = '';
             document.getElementById('h2hTable').innerHTML = '<div class="empty-state">Add two or more competitors above to compare.</div>';
@@ -482,12 +516,14 @@
                 auditLink.style.display = auditUrl ? '' : 'none';
                 if (auditUrl) auditLink.href = auditUrl;
 
-                const [rRes, prRes] = await Promise.all([
+                const [rRes, prRes, pRes] = await Promise.all([
                     fetch(window.competitionManager.getDataPath('results.json')),
-                    fetch(window.competitionManager.getDataPath('person_results.json'))
+                    fetch(window.competitionManager.getDataPath('person_results.json')),
+                    fetch(window.competitionManager.getDataPath('participants.json')).catch(() => null)
                 ]);
                 resultsData = await readJson(rRes, {});
                 personResultsData = await readJson(prRes, {});
+                participantsData = pRes ? await readJson(pRes, {}).catch(() => ({})) : {};
                 sortedNames = Object.keys(personResultsData).sort();
 
                 if (sortedNames.length === 0) {
@@ -497,6 +533,7 @@
                 }
 
                 heatFields = computeHeatFields(resultsData);
+                heatEntrants = computeHeatEntrants(personResultsData);
                 buildFilterOptions();
                 document.getElementById('lbSearchBox').style.display = '';
                 document.getElementById('lbControls').style.display = '';
@@ -739,20 +776,147 @@
         function buildLbDetailRow(name, divider) {
             const entries = (personResultsData[name] || []).filter(entryPassesFilters)
                 .sort((a, b) => heatNumber(a.heat) - heatNumber(b.heat));
+            const seen = {};
             const items = entries.map(e => {
                 const { field } = entryField(e);
                 const cls = placementClass(e.placement);
                 const color = { gold: 'var(--gold)', silver: 'var(--silver)', bronze: 'var(--bronze)' }[cls] || 'var(--text-primary)';
-                return `<li>
+                const key = `${e.heat}|${e.event}`;
+                // A teacher can dance the same heat twice (two students): number each.
+                const n = seen[key] = (seen[key] || 0) + 1;
+                const panelId = `${name}|${key}|${n}`;
+                const open = openHeats.has(panelId);
+                return `<li class="heat-row${open ? ' open' : ''}" data-panel="${escapeHtml(panelId)}" onclick="toggleHeatPanel(this)">
                     <span class="ev"><span class="heat">${escapeHtml(e.heat)}</span>${escapeHtml(e.event)}</span>
                     <span class="res" style="color:${color};">${placementDisplay(e.placement, e.reachedRound)}
                         <span class="of-field">${field ? `of ${field}` : ''}</span></span>
-                </li>`;
+                </li>${open ? heatPanelHtml(key, name, e) : ''}`;
             }).join('');
             return `<tr class="lb-detail${divider ? ' fav-divider' : ''}"><td colspan="8">
                 <ul class="lb-detail-list">${items}</ul>
                 <div class="lb-detail-foot"><a href="com.html?search=${encodeURIComponent(name)}">Schedule, partners &amp; scoresheets →</a></div>
             </td></tr>`;
+        }
+
+        // ── Heat drill-down ────────────────────────────────────────────────
+        // results.json rows only carry surnames ("Ramsawak/Petrova"), so full names
+        // come from inverting person_results.json: every person's entry for a heat
+        // carries the same back number (or, without one, the same names string) as
+        // their row in that heat's table. Verified: every final row in Toronto and
+        // National 2026 matches. Couples knocked out earlier have no row at all —
+        // only per-person entries with reachedRound — so they are listed by round.
+        function computeHeatEntrants(personResults) {
+            const out = {};
+            for (const [name, entries] of Object.entries(personResults)) {
+                for (const e of entries) {
+                    const key = `${e.heat}|${e.event}`;
+                    const h = out[key] || (out[key] = { couples: new Map(), eliminated: {} });
+                    if (e.placement || e.number) {
+                        const ek = e.number ? `#${e.number}` : `names:${e.names || ''}`;
+                        if (!h.couples.has(ek)) h.couples.set(ek, []);
+                        h.couples.get(ek).push(name);
+                    } else {
+                        const r = e.reachedRound || 'Earlier round';
+                        (h.eliminated[r] || (h.eliminated[r] = [])).push(name);
+                    }
+                }
+            }
+            return out;
+        }
+
+        function rowEntryKey(row) {
+            return row.number ? `#${row.number}` : `names:${row.names || ''}`;
+        }
+
+        // Pair people knocked out in the same round using participants.json partners.
+        function pairEliminated(names, heat, event) {
+            const left = new Set(names);
+            const groups = [];
+            for (const n of names) {
+                if (!left.has(n)) continue;
+                left.delete(n);
+                const partner = (participantsData[n]?.entries || [])
+                    .find(x => x.heat === heat && x.event === event)?.partner;
+                if (partner && left.has(partner)) { left.delete(partner); groups.push([n, partner]); }
+                else groups.push([n]);
+            }
+            return groups;
+        }
+
+        function personLinks(names, me) {
+            return names.map(n => `<span class="hp-link" onclick="event.stopPropagation(); openLbRow('${jsArg(n)}')">${escapeHtml(formatName(n))}</span>`).join(' &amp; ');
+        }
+
+        function heatPanelHtml(key, me, myEntry) {
+            const h = resultsData[key];
+            const who = heatEntrants[key] || { couples: new Map(), eliminated: {} };
+            if (!h) return `<li class="heat-panel"><div class="heat-panel-title">No scoresheet for this heat.</div></li>`;
+            const rows = (h.finalSummary && h.finalSummary.length) ? h.finalSummary : (h.dances?.[0]?.rows || []);
+            const multi = !!(h.finalSummary && h.finalSummary.length && h.multiDance);
+            const myKey = myEntry && (myEntry.placement || myEntry.number) ? rowEntryKey(myEntry) : null;
+            const sorted = [...rows].sort((a, b) => (parseInt(a.placement) || 99) - (parseInt(b.placement) || 99));
+            const { field } = heatFields[key] || {};
+            // Judges' marks live in the per-dance tables, not the summary rows.
+            const marksByEntry = new Map((h.dances?.[0]?.rows || []).map(r => [rowEntryKey(r), r.marks || {}]));
+
+            let html = `<li class="heat-panel" onclick="event.stopPropagation()">
+                <div class="heat-panel-title">${field || rows.length} ${(field || rows.length) === 1 ? 'entry' : 'entries'}${h.dances?.[0]?.judges ? ` · ${h.dances[0].judges.length} judges` : ''}</div>`;
+            if ((h.rounds || []).length > 1) html += `<div class="heat-round-label">Final</div>`;
+            html += `<table class="heat-table"><tbody>`;
+            for (const row of sorted) {
+                const ek = rowEntryKey(row);
+                const names = who.couples.get(ek) || [];
+                const label = names.length ? personLinks(names, me) : escapeHtml(row.names || '');
+                // Multi-dance: per-dance places (C1 S2 …). Single dance: judges' marks.
+                const extra = multi
+                    ? Object.entries(row.dances || {}).map(([d, p]) => `${d}${p}`).join(' ')
+                    : Object.values(row.marks || marksByEntry.get(rowEntryKey(row)) || {}).join(' ');
+                const cls = [ek === myKey ? 'hp-me' : '', names.some(n => Favorites.has(n)) ? 'hp-fav' : ''].filter(Boolean).join(' ');
+                const pc = placementClass(row.placement);
+                const color = { gold: 'var(--gold)', silver: 'var(--silver)', bronze: 'var(--bronze)' }[pc] || 'var(--text-primary)';
+                html += `<tr${cls ? ` class="${cls}"` : ''}>
+                    <td class="hp-place" style="color:${color};">${escapeHtml(row.placement || '–')}</td>
+                    <td class="hp-num">${row.number ? '#' + escapeHtml(row.number) : ''}</td>
+                    <td class="hp-names">${label}</td>
+                    <td class="hp-extra" title="${multi ? 'Placement per dance' : 'Judges’ marks'}">${escapeHtml(extra)}</td>
+                </tr>`;
+            }
+            html += `</tbody></table>`;
+
+            // Earlier-round exits, latest round first (Semi-final before Quarter-final).
+            const [heatNum, ...ev] = key.split('|');
+            const order = ['Semi-final', 'Quarter-final', 'Second Round', 'First Round'];
+            const rounds = Object.keys(who.eliminated)
+                .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+            for (const r of rounds) {
+                const groups = pairEliminated(who.eliminated[r], heatNum, ev.join('|'));
+                html += `<div class="heat-round-label">Out in ${escapeHtml(r)} · ${groups.length}</div>
+                    <table class="heat-table"><tbody>` +
+                    groups.map(g => {
+                        const cls = [g.includes(me) && !myKey ? 'hp-me' : '', g.some(n => Favorites.has(n)) ? 'hp-fav' : ''].filter(Boolean).join(' ');
+                        return `<tr${cls ? ` class="${cls}"` : ''}><td class="hp-names">${personLinks(g, me)}</td></tr>`;
+                    }).join('') + `</tbody></table>`;
+            }
+            return html + `</li>`;
+        }
+
+        function toggleHeatPanel(li) {
+            const id = li.dataset.panel;
+            const next = li.nextElementSibling;
+            if (openHeats.has(id)) {
+                openHeats.delete(id);
+                li.classList.remove('open');
+                if (next && next.classList.contains('heat-panel')) next.remove();
+                return;
+            }
+            openHeats.add(id);
+            li.classList.add('open');
+            const [person, heat, ...rest] = id.split('|');
+            rest.pop(); // the per-heat counter
+            const key = `${heat}|${rest.join('|')}`;
+            const nth = parseInt(id.split('|').pop());
+            const entry = (personResultsData[person] || []).filter(e => `${e.heat}|${e.event}` === key)[nth - 1];
+            li.insertAdjacentHTML('afterend', heatPanelHtml(key, person, entry));
         }
 
         function toggleLbRow(name) {
