@@ -235,7 +235,13 @@
         .name-link:hover { text-decoration: underline; }
         .leaderboard-table .fav-col { width: 32px; text-align: center; padding-left: 6px; padding-right: 0; }
         .leaderboard-table tr.is-favorite td { background: color-mix(in srgb, var(--gold) 8%, transparent); }
-        .leaderboard-table tr.fav-divider td { border-bottom: 2px solid var(--gold); }
+        .leaderboard-table tr.lb-section td {
+            padding: 10px 12px 6px; font-size: 0.75em; font-weight: 600;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            color: var(--text-secondary); background: var(--bg-primary); cursor: default;
+            border-bottom: 1px solid var(--bg-tertiary);
+        }
+        .leaderboard-table tr.lb-section:first-child td { color: var(--gold); }
         .fav-star {
             background: none; border: none; padding: 2px 4px; font-size: 1.1em; line-height: 1;
             cursor: pointer; color: var(--text-secondary); opacity: 0.5;
@@ -452,6 +458,7 @@
         // key "Heat N|Event" -> { field, roundCouples: { 'Final'|'Semi-final'|…: couples } }
         let heatFields = {};
         let expandedName = null;
+        let expandedSection = 'all'; // 'fav' block or the full 'all' ranking
         let participantsData = {};   // optional: partner per heat, to pair eliminated couples
         let heatEntrants = {};       // key -> { couples: Map(entryKey -> [names]), eliminated: { round: [names] } }
         const openHeats = new Set(); // `${person}|${heatKey}|${n}` panels kept open across re-renders
@@ -732,8 +739,10 @@
             // Favorites float above the ranking but keep the active sort among
             // themselves; rank numbers stay the true rank.
             rows.forEach((r, i) => { r.rank = i + 1; });
-            const pinned = Favorites.pinFirst(rows, r => r.name);
-            const favCount = lbFilters.favOnly ? 0 : pinned.filter(r => Favorites.has(r.name)).length;
+            // Favorites get their own block on top AND stay in the full ranking
+            // below, so the scoreboard is never missing anyone.
+            const favRows = lbFilters.favOnly ? [] : rows.filter(r => Favorites.has(r.name));
+            const colCount = lbFilters.solo ? 9 : 8;
 
             const th = (col, title, long, short) => {
                 const arrow = lbSortCol === col ? (lbSortAsc ? '↑' : '↓') : '';
@@ -756,15 +765,11 @@
                 </thead>
                 <tbody>
             `;
-            pinned.forEach((r, i) => {
-                const fav = i < favCount;
-                const isOpen = expandedName === r.name;
-                const cls = [
-                    fav ? 'is-favorite' : '',
-                    fav && i === favCount - 1 && favCount < pinned.length && !isOpen ? 'fav-divider' : '',
-                    isOpen ? 'expanded' : ''
-                ].filter(Boolean).join(' ');
-                html += `<tr data-name="${escapeHtml(r.name)}"${cls ? ` class="${cls}"` : ''} onclick="toggleLbRow('${jsArg(r.name)}')">
+            const rowHtml = (r, section) => {
+                const fav = Favorites.has(r.name);
+                const isOpen = expandedName === r.name && expandedSection === section;
+                const cls = [fav ? 'is-favorite' : '', isOpen ? 'expanded' : ''].filter(Boolean).join(' ');
+                let out = `<tr data-name="${escapeHtml(r.name)}" data-section="${section}"${cls ? ` class="${cls}"` : ''} onclick="toggleLbRow('${jsArg(r.name)}', '${section}')">
                     <td class="fav-col">${Favorites.starHtml(r.name)}</td>
                     <td class="rank-col">${r.rank}</td>
                     <td><span class="name-link">${escapeHtml(formatName(r.name))}</span></td>
@@ -775,8 +780,16 @@
                     <td style="text-align:center;">${r.beaten || '–'}</td>
                     <td style="text-align:center;color:var(--text-secondary);">${r.total}</td>
                 </tr>`;
-                if (isOpen) html += buildLbDetailRow(r.name, fav && i === favCount - 1 && favCount < pinned.length);
-            });
+                if (isOpen) out += buildLbDetailRow(r.name);
+                return out;
+            };
+            const sectionLabel = text => `<tr class="lb-section"><td colspan="${colCount}">${text}</td></tr>`;
+            if (favRows.length) {
+                html += sectionLabel(`★ Favorites · ${favRows.length}`);
+                favRows.forEach(r => { html += rowHtml(r, 'fav'); });
+                html += sectionLabel(`All competitors · ${rows.length}`);
+            }
+            rows.forEach(r => { html += rowHtml(r, 'all'); });
             html += `</tbody></table></div>`;
 
             document.getElementById('leaderboardContent').innerHTML = html;
@@ -788,7 +801,7 @@
         }
 
         // Inline per-person breakdown — what used to need a trip to com.html.
-        function buildLbDetailRow(name, divider) {
+        function buildLbDetailRow(name) {
             const entries = (personResultsData[name] || []).filter(entryPassesFilters)
                 .sort((a, b) => heatNumber(a.heat) - heatNumber(b.heat));
             const seen = {};
@@ -807,7 +820,7 @@
                         <span class="of-field">${field < 2 ? '<span class="solo-tag">solo</span>' : `of ${field}`}</span></span>
                 </li>${open ? heatPanelHtml(key, name, e) : ''}`;
             }).join('');
-            return `<tr class="lb-detail${divider ? ' fav-divider' : ''}"><td colspan="${lbFilters.solo ? 9 : 8}">
+            return `<tr class="lb-detail"><td colspan="${lbFilters.solo ? 9 : 8}">
                 <ul class="lb-detail-list">${items}</ul>
                 <div class="lb-detail-foot"><a href="com.html?search=${encodeURIComponent(name)}">Schedule, partners &amp; scoresheets →</a></div>
             </td></tr>`;
@@ -934,8 +947,10 @@
             li.insertAdjacentHTML('afterend', heatPanelHtml(key, person, entry));
         }
 
-        function toggleLbRow(name) {
-            expandedName = expandedName === name ? null : name;
+        function toggleLbRow(name, section = 'all') {
+            const same = expandedName === name && expandedSection === section;
+            expandedName = same ? null : name;
+            expandedSection = section;
             buildLeaderboard();
         }
 
@@ -949,7 +964,8 @@
                 const name = tr.getAttribute('data-name');
                 const isMatch = !!q && (name.toLowerCase().includes(q) || formatName(name).toLowerCase().includes(q));
                 tr.classList.toggle('lb-highlight', isMatch);
-                if (isMatch && !firstMatch) firstMatch = tr;
+                // Scroll to the true ranking, not the favorites copy.
+                if (isMatch && !firstMatch && tr.dataset.section === 'all') firstMatch = tr;
             });
             if (scroll && firstMatch) firstMatch.scrollIntoView({ block: 'center', behavior: 'smooth' });
 
@@ -971,8 +987,9 @@
             document.getElementById('lbDropdown').classList.remove('open');
             document.getElementById('lbSearch').value = '';
             expandedName = name;
+            expandedSection = 'all';
             buildLeaderboard();
-            const tr = [...document.querySelectorAll('#leaderboardContent tr[data-name]')]
+            const tr = [...document.querySelectorAll('#leaderboardContent tr[data-section="all"]')]
                 .find(el => el.getAttribute('data-name') === name);
             if (tr) tr.scrollIntoView({ block: 'start', behavior: 'smooth' });
             else goToDancePage(name);
