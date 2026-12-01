@@ -977,7 +977,9 @@
         }
 
         function sortLeaderboard(rows, col, asc) {
-            const tie = (a, b) => b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze || b.beaten - a.beaten || a.name.localeCompare(b.name);
+            // Contested medals rank first; solo wins only break ties (0 when hidden).
+            const tie = (a, b) => b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze
+                || b.beaten - a.beaten || (b.solo || 0) - (a.solo || 0) || a.name.localeCompare(b.name);
             rows.sort((a, b) => {
                 const d = (b[col] ?? 0) - (a[col] ?? 0);
                 return (asc ? -d : d) || tie(a, b);
