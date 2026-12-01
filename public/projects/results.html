@@ -414,7 +414,7 @@
             </div>
             <div id="lbControls" style="display:none;">
                 <div class="lb-filters">
-                    <label class="lb-toggle" id="soloToggle" title="Show wins in heats where the couple was the only entry, in their own Solo column">
+                    <label class="lb-toggle" id="soloToggle" title="Count wins in heats where the couple was the only entry; the Solo column shows how many">
                         <input type="checkbox" id="showSolo" onchange="setLbFilter('solo', this.checked)"> Solo medals
                     </label>
                     <label class="lb-toggle" id="favOnlyToggle">
@@ -456,8 +456,8 @@
         let heatEntrants = {};       // key -> { couples: Map(entryKey -> [names]), eliminated: { round: [names] } }
         const openHeats = new Set(); // `${person}|${heatKey}|${n}` panels kept open across re-renders
         const LB_SOLO_KEY = 'danceLbShowSolo';
-        // solo: also list single-entry heats, counted in a separate Solo column —
-        // gold/silver/bronze always mean a couple actually beat someone.
+        // solo: also count single-entry heats in the medal columns; the Solo
+        // column shows how many of those medals were uncontested.
         const lbFilters = { solo: readSoloPref(), favOnly: false, style: '', level: '', age: '' };
 
         function readSoloPref() {
@@ -692,7 +692,7 @@
             if (!lbFilters.solo) {
                 parts.push(`Medals count heats with 2+ couples — ${uncontested.toLocaleString()} of ${all.length.toLocaleString()} heats had a single entry and are hidden. <button onclick="setLbFilter('solo', true)">Show solo medals</button>`);
             } else {
-                parts.push(`🥇🥈🥉 count heats with 2+ couples; <b>Solo</b> counts the ${uncontested.toLocaleString()} heats with a single entry. <button onclick="setLbFilter('solo', false)">Hide solo</button>`);
+                parts.push(`Medals include ${uncontested.toLocaleString()} heats with a single entry — <b>Solo</b> shows how many of each person's medals were uncontested. <button onclick="setLbFilter('solo', false)">Contested only</button>`);
             }
             document.getElementById('lbSummary').innerHTML = parts.join(' ');
         }
@@ -709,7 +709,9 @@
                 let gold = 0, silver = 0, bronze = 0, beaten = 0, solo = 0;
                 for (const e of entries) {
                     const p = parseInt(e.placement);
-                    if (isSolo(e)) { if (p >= 1 && p <= 3) solo++; continue; }
+                    // With Solo on, uncontested wins count as medals too; the Solo
+                    // column says how many of those medals had no opponent.
+                    if (isSolo(e) && p >= 1 && p <= 3) solo++;
                     if (p === 1) gold++;
                     else if (p === 2) silver++;
                     else if (p === 3) bronze++;
@@ -747,7 +749,7 @@
                         ${th('gold', 'Gold', '🥇<span class="th-long"> Gold</span>')}
                         ${th('silver', 'Silver', '🥈<span class="th-long"> Silver</span>')}
                         ${th('bronze', 'Bronze', '🥉<span class="th-long"> Bronze</span>')}
-                        ${lbFilters.solo ? th('solo', 'Wins in heats with a single entry — no opponent', '<span class="th-long">Solo</span>', 'Solo') : ''}
+                        ${lbFilters.solo ? th('solo', 'Medals won in heats with a single entry (no opponent) — already included in 🥇🥈🥉', '<span class="th-long">Solo</span>', 'Solo') : ''}
                         ${th('beaten', 'Couples finished ahead of, incl. those knocked out in earlier rounds', '<span class="th-long">Beaten</span>', 'Beat')}
                         ${th('total', 'Events counted', '<span class="th-long">Events</span>', 'Evts')}
                     </tr>
@@ -977,9 +979,9 @@
         }
 
         function sortLeaderboard(rows, col, asc) {
-            // Contested medals rank first; solo wins only break ties (0 when hidden).
+            // On equal medals, fewer uncontested ones ranks higher (0 when hidden).
             const tie = (a, b) => b.gold - a.gold || b.silver - a.silver || b.bronze - a.bronze
-                || b.beaten - a.beaten || (b.solo || 0) - (a.solo || 0) || a.name.localeCompare(b.name);
+                || b.beaten - a.beaten || (a.solo || 0) - (b.solo || 0) || a.name.localeCompare(b.name);
             rows.sort((a, b) => {
                 const d = (b[col] ?? 0) - (a[col] ?? 0);
                 return (asc ? -d : d) || tie(a, b);
