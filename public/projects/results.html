@@ -461,7 +461,7 @@
         const lbFilters = { solo: readSoloPref(), favOnly: false, style: '', level: '', age: '' };
 
         function readSoloPref() {
-            try { return localStorage.getItem(LB_SOLO_KEY) === '1'; } catch (e) { return false; }
+            try { return localStorage.getItem(LB_SOLO_KEY) !== '0'; } catch (e) { return true; }
         }
 
         // Safe single-quoted JS string inside a double-quoted onclick attribute.
