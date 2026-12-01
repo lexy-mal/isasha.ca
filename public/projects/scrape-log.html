@@ -361,6 +361,21 @@
         const PASSWORD_GATE_KEY = 'comPageUnlocked';
         const PASSWORD_GATE_VALUE = '12345';
 
+        // Remembered per device (localStorage), not per tab, so the password is
+        // asked once. Storage can throw (private mode, blocked site data): then
+        // the gate simply asks again next time.
+        function isGateUnlocked() {
+            try {
+                if (localStorage.getItem(PASSWORD_GATE_KEY) === '1') return true;
+                // Carry over tabs unlocked before the device was remembered.
+                if (sessionStorage.getItem(PASSWORD_GATE_KEY) === '1') { rememberGateUnlock(); return true; }
+            } catch (e) { /* storage unavailable */ }
+            return false;
+        }
+        function rememberGateUnlock() {
+            try { localStorage.setItem(PASSWORD_GATE_KEY, '1'); } catch (e) { /* this visit only */ }
+        }
+
         function unlockPasswordGate() {
             document.getElementById('passwordGate').classList.add('gate-hidden');
             document.getElementById('mainContainer').classList.remove('gate-hidden');
@@ -371,7 +386,7 @@
             const input = document.getElementById('passwordGateInput');
             const errorEl = document.getElementById('passwordGateError');
             if (input.value === PASSWORD_GATE_VALUE) {
-                sessionStorage.setItem(PASSWORD_GATE_KEY, '1');
+                rememberGateUnlock();
                 unlockPasswordGate();
             } else {
                 errorEl.textContent = 'Incorrect password.';
@@ -384,7 +399,7 @@
             if (e.key === 'Enter') submitPasswordGate();
         });
 
-        if (sessionStorage.getItem(PASSWORD_GATE_KEY) === '1') {
+        if (isGateUnlocked()) {
             unlockPasswordGate();
         } else {
             document.getElementById('passwordGateInput').focus();
