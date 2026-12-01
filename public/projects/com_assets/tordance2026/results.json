@@ -53161,7 +53161,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53181,13 +53181,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "140",
             "names": "Grigoryev/Komashko",
@@ -53198,7 +53204,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53208,16 +53215,8 @@
         "number": "140",
         "names": "Grigoryev/Komashko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "140",
-        "names": "Grigoryev/Komashko",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53244,7 +53243,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53264,13 +53263,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -53281,7 +53286,8 @@
               "07": "94",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53291,16 +53297,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53327,7 +53325,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53347,13 +53345,19 @@
               "12": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "157",
             "names": "Tse/Rozdorozhnyi",
@@ -53364,7 +53368,8 @@
               "07": "90",
               "12": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53374,16 +53379,8 @@
         "number": "157",
         "names": "Tse/Rozdorozhnyi",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "157",
-        "names": "Tse/Rozdorozhnyi",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53410,7 +53407,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53430,13 +53427,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -53447,7 +53450,8 @@
               "07": "91",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53457,16 +53461,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53493,7 +53489,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53513,13 +53509,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "140",
             "names": "Grigoryev/Komashko",
@@ -53530,7 +53532,8 @@
               "07": "90",
               "12": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53540,16 +53543,8 @@
         "number": "140",
         "names": "Grigoryev/Komashko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "140",
-        "names": "Grigoryev/Komashko",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53576,7 +53571,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53596,13 +53591,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -53613,7 +53614,8 @@
               "07": "93",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53623,16 +53625,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53659,7 +53653,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -53679,13 +53673,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -53696,7 +53696,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53706,16 +53707,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53861,7 +53854,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -53881,13 +53874,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "140",
             "names": "Grigoryev/Komashko",
@@ -53898,7 +53897,8 @@
               "07": "90",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53908,16 +53908,8 @@
         "number": "140",
         "names": "Grigoryev/Komashko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "140",
-        "names": "Grigoryev/Komashko",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -53944,7 +53936,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -53964,13 +53956,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -53981,7 +53979,8 @@
               "07": "92",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -53991,16 +53990,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54027,7 +54018,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54047,13 +54038,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "121",
             "names": "Vilensky/Korzon",
@@ -54064,7 +54061,8 @@
               "07": "90",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54074,16 +54072,8 @@
         "number": "121",
         "names": "Vilensky/Korzon",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "121",
-        "names": "Vilensky/Korzon",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54117,7 +54107,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54137,13 +54127,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -54154,7 +54150,8 @@
               "07": "92",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54164,16 +54161,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54199,7 +54188,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54219,13 +54208,19 @@
               "12": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "230",
             "names": "Lysenko/",
@@ -54236,7 +54231,8 @@
               "07": "89",
               "12": "91"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54246,16 +54242,8 @@
         "number": "230",
         "names": "Lysenko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "230",
-        "names": "Lysenko/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54335,7 +54323,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54355,13 +54343,19 @@
               "12": "94"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "137",
             "names": "Bazarnitskyi/Dobrianska",
@@ -54372,7 +54366,8 @@
               "07": "88",
               "12": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54382,16 +54377,8 @@
         "number": "137",
         "names": "Bazarnitskyi/Dobrianska",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "137",
-        "names": "Bazarnitskyi/Dobrianska",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54425,7 +54412,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54445,13 +54432,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "140",
             "names": "Grigoryev/Komashko",
@@ -54462,7 +54455,8 @@
               "07": "92",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54472,16 +54466,8 @@
         "number": "140",
         "names": "Grigoryev/Komashko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "140",
-        "names": "Grigoryev/Komashko",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54508,7 +54494,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54528,13 +54514,19 @@
               "12": "98"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -54545,7 +54537,8 @@
               "07": "94",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54555,16 +54548,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54591,7 +54576,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54611,13 +54596,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "132",
             "names": "Dobrianska/Borisova",
@@ -54628,7 +54619,8 @@
               "07": "90",
               "12": "94"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54638,16 +54630,8 @@
         "number": "132",
         "names": "Dobrianska/Borisova",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "132",
-        "names": "Dobrianska/Borisova",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54674,7 +54658,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54694,13 +54678,19 @@
               "12": "98"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -54711,7 +54701,8 @@
               "07": "93",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54721,16 +54712,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54757,7 +54740,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/C)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -54777,13 +54760,19 @@
               "12": "94"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "ChaCha",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "ChaCha",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "137",
             "names": "Bazarnitskyi/Dobrianska",
@@ -54794,7 +54783,8 @@
               "07": "89",
               "12": "94"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54804,16 +54794,8 @@
         "number": "137",
         "names": "Bazarnitskyi/Dobrianska",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "137",
-        "names": "Bazarnitskyi/Dobrianska",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "C": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54840,7 +54822,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/C)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -54860,13 +54842,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "ChaCha",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "ChaCha",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "139",
             "names": "Kuruts/Borisova",
@@ -54877,7 +54865,8 @@
               "07": "89",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54887,16 +54876,8 @@
         "number": "139",
         "names": "Kuruts/Borisova",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "139",
-        "names": "Kuruts/Borisova",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "C": "1"
         },
         "total": "1",
         "placement": "1"
@@ -54923,7 +54904,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -54943,13 +54924,19 @@
               "12": "98"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "140",
             "names": "Grigoryev/Komashko",
@@ -54960,7 +54947,8 @@
               "07": "90",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -54970,16 +54958,8 @@
         "number": "140",
         "names": "Grigoryev/Komashko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "140",
-        "names": "Grigoryev/Komashko",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55006,7 +54986,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -55026,13 +55006,19 @@
               "12": "98"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -55043,7 +55029,8 @@
               "07": "92",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55053,16 +55040,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55089,7 +55068,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -55109,13 +55088,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "121",
             "names": "Vilensky/Korzon",
@@ -55126,7 +55111,8 @@
               "07": "91",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55136,16 +55122,8 @@
         "number": "121",
         "names": "Vilensky/Korzon",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "121",
-        "names": "Vilensky/Korzon",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55172,7 +55150,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -55192,13 +55170,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -55209,7 +55193,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55219,16 +55204,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55309,7 +55286,7 @@
     ],
     "dances": [
       {
-        "dance": "(P/J)",
+        "dance": "PasoDoble",
         "judges": [
           "02",
           "04",
@@ -55329,13 +55306,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/Sanchez",
@@ -55346,7 +55329,8 @@
               "07": "91",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55356,16 +55340,8 @@
         "number": "146",
         "names": "Rascanu/Sanchez",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/Sanchez",
-        "dances": {
-          "(": "1"
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55392,7 +55368,7 @@
     ],
     "dances": [
       {
-        "dance": "(P/J)",
+        "dance": "PasoDoble",
         "judges": [
           "02",
           "04",
@@ -55412,13 +55388,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Muzychka/Nor-Arevian",
@@ -55429,7 +55411,8 @@
               "07": "91",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55439,16 +55422,8 @@
         "number": "126",
         "names": "Muzychka/Nor-Arevian",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Muzychka/Nor-Arevian",
-        "dances": {
-          "(": "1"
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55530,7 +55505,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55550,13 +55525,19 @@
               "12": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "230",
             "names": "Lysenko/",
@@ -55567,7 +55548,8 @@
               "07": "89",
               "12": "90"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55577,16 +55559,8 @@
         "number": "230",
         "names": "Lysenko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "230",
-        "names": "Lysenko/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55611,7 +55585,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55631,13 +55605,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -55648,7 +55628,8 @@
               "07": "90",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55658,16 +55639,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55692,7 +55665,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55712,13 +55685,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -55729,7 +55708,8 @@
               "07": "91",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55739,16 +55719,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55774,7 +55746,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/T)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55794,13 +55766,19 @@
               "12": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Tango",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Tango",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "157",
             "names": "Tse/Rozdorozhnyi",
@@ -55811,7 +55789,8 @@
               "07": "91",
               "12": "92"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55821,16 +55800,8 @@
         "number": "157",
         "names": "Tse/Rozdorozhnyi",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "157",
-        "names": "Tse/Rozdorozhnyi",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "T": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55856,7 +55827,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55876,13 +55847,19 @@
               "12": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "230",
             "names": "Lysenko/",
@@ -55893,7 +55870,8 @@
               "07": "89",
               "12": "90"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55903,16 +55881,8 @@
         "number": "230",
         "names": "Lysenko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "230",
-        "names": "Lysenko/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -55937,7 +55907,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -55957,13 +55927,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -55974,7 +55950,8 @@
               "07": "90",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -55984,16 +55961,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56018,7 +55987,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/Q)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -56038,13 +56007,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Quickstep",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Quickstep",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -56055,7 +56030,8 @@
               "07": "91",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56065,16 +56041,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "Q": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56154,7 +56122,7 @@
     ],
     "dances": [
       {
-        "dance": "(W/C)",
+        "dance": "Waltz",
         "judges": [
           "02",
           "04",
@@ -56174,13 +56142,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "ChaCha",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "ChaCha",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "132",
             "names": "Dobrianska/Borisova",
@@ -56191,7 +56165,8 @@
               "07": "92",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56201,16 +56176,8 @@
         "number": "132",
         "names": "Dobrianska/Borisova",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "132",
-        "names": "Dobrianska/Borisova",
-        "dances": {
-          "(": "1"
+          "W": "1",
+          "C": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56353,7 +56320,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56373,13 +56340,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "156",
             "names": "Komashko/",
@@ -56390,7 +56363,8 @@
               "07": "89",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56400,16 +56374,8 @@
         "number": "156",
         "names": "Komashko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "156",
-        "names": "Komashko/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56434,7 +56400,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56454,13 +56420,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -56471,7 +56443,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56481,16 +56454,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56515,7 +56480,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56535,13 +56500,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -56552,7 +56523,8 @@
               "07": "90",
               "12": "92"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56562,16 +56534,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56597,7 +56561,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56617,13 +56581,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "121",
             "names": "Vilensky/Korzon",
@@ -56634,7 +56604,8 @@
               "07": "90",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56644,16 +56615,8 @@
         "number": "121",
         "names": "Vilensky/Korzon",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "121",
-        "names": "Vilensky/Korzon",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56693,7 +56656,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56713,13 +56676,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "156",
             "names": "Komashko/",
@@ -56730,7 +56699,8 @@
               "07": "92",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56740,16 +56710,8 @@
         "number": "156",
         "names": "Komashko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "156",
-        "names": "Komashko/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56774,7 +56736,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56794,13 +56756,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -56811,7 +56779,8 @@
               "07": "90",
               "12": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56821,16 +56790,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56855,7 +56816,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56875,13 +56836,19 @@
               "12": "98"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -56892,7 +56859,8 @@
               "07": "92",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56902,16 +56870,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -56937,7 +56897,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -56957,13 +56917,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "121",
             "names": "Vilensky/Korzon",
@@ -56974,7 +56940,8 @@
               "07": "91",
               "12": "97"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -56984,16 +56951,8 @@
         "number": "121",
         "names": "Vilensky/Korzon",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "121",
-        "names": "Vilensky/Korzon",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57020,7 +56979,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -57040,13 +56999,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "132",
             "names": "Dobrianska/Borisova",
@@ -57057,7 +57022,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57067,16 +57033,8 @@
         "number": "132",
         "names": "Dobrianska/Borisova",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "132",
-        "names": "Dobrianska/Borisova",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57102,7 +57060,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -57122,13 +57080,19 @@
               "12": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "230",
             "names": "Lysenko/",
@@ -57139,7 +57103,8 @@
               "07": "89",
               "12": "90"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57149,16 +57114,8 @@
         "number": "230",
         "names": "Lysenko/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "230",
-        "names": "Lysenko/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57183,7 +57140,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -57203,13 +57160,19 @@
               "12": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -57220,7 +57183,8 @@
               "07": "92",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57230,16 +57194,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57264,7 +57220,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -57284,13 +57240,19 @@
               "12": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -57301,7 +57263,8 @@
               "07": "92",
               "12": "94"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57311,16 +57274,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57346,7 +57301,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "04",
@@ -57366,13 +57321,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "121",
             "names": "Vilensky/Korzon",
@@ -57383,7 +57344,8 @@
               "07": "90",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57393,16 +57355,8 @@
         "number": "121",
         "names": "Vilensky/Korzon",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "121",
-        "names": "Vilensky/Korzon",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57435,7 +57389,7 @@
     ],
     "dances": [
       {
-        "dance": "(P/J)",
+        "dance": "PasoDoble",
         "judges": [
           "02",
           "04",
@@ -57455,13 +57409,19 @@
               "12": "94"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "130",
             "names": "Muzychka/",
@@ -57472,7 +57432,8 @@
               "07": "91",
               "12": "95"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57482,16 +57443,8 @@
         "number": "130",
         "names": "Muzychka/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "130",
-        "names": "Muzychka/",
-        "dances": {
-          "(": "1"
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -57516,7 +57469,7 @@
     ],
     "dances": [
       {
-        "dance": "(P/J)",
+        "dance": "PasoDoble",
         "judges": [
           "02",
           "04",
@@ -57536,13 +57489,19 @@
               "12": "95"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "04",
+          "06",
+          "07",
+          "12"
+        ],
+        "rows": [
           {
             "number": "146",
             "names": "Rascanu/",
@@ -57553,7 +57512,8 @@
               "07": "92",
               "12": "98"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -57563,16 +57523,8 @@
         "number": "146",
         "names": "Rascanu/",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "146",
-        "names": "Rascanu/",
-        "dances": {
-          "(": "1"
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -88604,7 +88556,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R/S)",
+        "dance": "ChaCha",
         "judges": [
           "03",
           "04",
@@ -88628,13 +88580,21 @@
               "10": "92"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -88648,13 +88608,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -88667,7 +88635,8 @@
               "09": "94",
               "10": "94"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -88677,25 +88646,9 @@
         "number": "126",
         "names": "Nor-Arevian/Harting",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -89382,7 +89335,7 @@
     ],
     "dances": [
       {
-        "dance": "(P/J)",
+        "dance": "PasoDoble",
         "judges": [
           "03",
           "04",
@@ -89406,13 +89359,21 @@
               "10": "92"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -89425,7 +89386,8 @@
               "09": "94",
               "10": "92"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -89435,16 +89397,8 @@
         "number": "126",
         "names": "Nor-Arevian/Harting",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -91672,7 +91626,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S/R/P/J)",
+        "dance": "ChaCha",
         "judges": [
           "03",
           "04",
@@ -91696,13 +91650,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -91716,13 +91678,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -91736,13 +91706,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "PasoDoble",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "PasoDoble",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -91756,13 +91734,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -91775,7 +91761,8 @@
               "09": "94",
               "10": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -91785,43 +91772,11 @@
         "number": "126",
         "names": "Nor-Arevian/Harting",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1",
+          "R": "1",
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -92552,7 +92507,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S/R/P/J)",
+        "dance": "ChaCha",
         "judges": [
           "03",
           "04",
@@ -92576,13 +92531,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -92596,13 +92559,21 @@
               "10": "94"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -92616,13 +92587,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "PasoDoble",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "PasoDoble",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -92636,13 +92615,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -92655,7 +92642,8 @@
               "09": "95",
               "10": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -92665,43 +92653,11 @@
         "number": "126",
         "names": "Nor-Arevian/Harting",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1",
+          "R": "1",
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"
@@ -95116,7 +95072,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/S/R/P/J)",
+        "dance": "ChaCha",
         "judges": [
           "02",
           "03",
@@ -95140,13 +95096,21 @@
               "10": "93"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "02",
+          "03",
+          "04",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -95160,13 +95124,21 @@
               "10": "92"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "02",
+          "03",
+          "04",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -95180,13 +95152,21 @@
               "10": "94"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "PasoDoble",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "PasoDoble",
+        "judges": [
+          "02",
+          "03",
+          "04",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -95200,13 +95180,21 @@
               "10": "92"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Jive",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Jive",
+        "judges": [
+          "02",
+          "03",
+          "04",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "rows": [
           {
             "number": "126",
             "names": "Nor-Arevian/Harting",
@@ -95219,7 +95207,8 @@
               "09": "95",
               "10": "93"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -95229,43 +95218,11 @@
         "number": "126",
         "names": "Nor-Arevian/Harting",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "126",
-        "names": "Nor-Arevian/Harting",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "S": "1",
+          "R": "1",
+          "P": "1",
+          "J": "1"
         },
         "total": "1",
         "placement": "1"

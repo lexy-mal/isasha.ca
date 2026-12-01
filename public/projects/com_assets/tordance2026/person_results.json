@@ -16594,17 +16594,8 @@
       "number": "157",
       "names": "Tse/Rozdorozhnyi",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "L-PD Pre-Comp. Assisted Beginner BALLROOM (W/T)",
-      "placement": "1",
-      "number": "157",
-      "names": "Tse/Rozdorozhnyi",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -16614,17 +16605,8 @@
       "number": "157",
       "names": "Tse/Rozdorozhnyi",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 236",
-      "event": "L-PD Pre-Comp. Assisted Pre-Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "157",
-      "names": "Tse/Rozdorozhnyi",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21376,17 +21358,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21396,17 +21369,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -21416,17 +21380,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -21436,17 +21391,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -21456,17 +21402,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     }
   ],
@@ -21478,17 +21415,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21498,17 +21426,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -21518,17 +21437,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -21538,17 +21448,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -21558,17 +21459,8 @@
       "number": "140",
       "names": "Grigoryev/Komashko",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "AC-JV1 Pre-Comp. Couple Pre-Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "140",
-      "names": "Grigoryev/Komashko",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     }
   ],
@@ -21580,17 +21472,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21600,17 +21483,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -21620,17 +21494,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -21640,17 +21505,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -21660,17 +21516,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -21680,17 +21527,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 234",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -21700,17 +21538,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 236",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21720,17 +21549,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 237",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -21740,17 +21560,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 240",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -21760,17 +21571,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -21780,17 +21582,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 242",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -21800,17 +21593,8 @@
       "number": "146",
       "names": "Rascanu/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 243",
-      "event": "A-JV1 Pre-Comp. Solo Individual Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     }
   ],
@@ -21822,17 +21606,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -21842,17 +21617,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -21862,17 +21628,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -21882,17 +21639,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -21902,17 +21650,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -21922,17 +21661,8 @@
       "number": "146",
       "names": "Rascanu/Sanchez",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 234",
-      "event": "AC-JV1 Pre-Comp. Couple Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "146",
-      "names": "Rascanu/Sanchez",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22015,17 +21745,8 @@
       "number": "157",
       "names": "Tse/Rozdorozhnyi",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "L-PD Pre-Comp. Assisted Beginner BALLROOM (W/T)",
-      "placement": "1",
-      "number": "157",
-      "names": "Tse/Rozdorozhnyi",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -22035,17 +21756,8 @@
       "number": "157",
       "names": "Tse/Rozdorozhnyi",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 236",
-      "event": "L-PD Pre-Comp. Assisted Pre-Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "157",
-      "names": "Tse/Rozdorozhnyi",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -22081,17 +21793,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "L-PD Pre-Comp. Assisted Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -22101,17 +21804,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "L-PD Pre-Comp. Assisted Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -22121,17 +21815,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -22141,17 +21826,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -22161,17 +21837,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -22181,17 +21848,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 234",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22269,27 +21927,9 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 347",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (C/R/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 347",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (C/R/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1",
+        "S": "1"
       }
     },
     {
@@ -22299,17 +21939,8 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 348",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22319,47 +21950,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22369,47 +21964,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22419,47 +21978,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22549,17 +22072,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 225",
-      "event": "L-PD Pre-Comp. Assisted Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -22569,17 +22083,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 226",
-      "event": "L-PD Pre-Comp. Assisted Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -22589,17 +22094,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -22609,17 +22105,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -22629,17 +22116,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -22649,17 +22127,8 @@
       "number": "126",
       "names": "Muzychka/Nor-Arevian",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 234",
-      "event": "L-PD Pre-Comp. Assisted Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Muzychka/Nor-Arevian",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -22669,17 +22138,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 236",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze BALLROOM (W/T)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -22689,17 +22149,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 237",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -22709,17 +22160,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 240",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze LATIN (C/S)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -22729,17 +22171,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze LATIN (C/J)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -22749,17 +22182,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 242",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -22769,17 +22193,8 @@
       "number": "130",
       "names": "Muzychka/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 243",
-      "event": "A-PD Pre-Comp. Solo Individual Bronze LATIN (P/J)",
-      "placement": "1",
-      "number": "130",
-      "names": "Muzychka/",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     }
   ],
@@ -22804,20 +22219,8 @@
       "number": "137",
       "names": "Bazarnitskyi/Dobrianska",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-PD Pre-Comp. Couple Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "137",
-      "names": "Bazarnitskyi/Dobrianska",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       },
       "rounds": [
         "Final"
@@ -22830,17 +22233,8 @@
       "number": "137",
       "names": "Bazarnitskyi/Dobrianska",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 231",
-      "event": "AC-PD Pre-Comp. Couple Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "137",
-      "names": "Bazarnitskyi/Dobrianska",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     }
   ],
@@ -22865,20 +22259,8 @@
       "number": "137",
       "names": "Bazarnitskyi/Dobrianska",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 230",
-      "event": "AC-PD Pre-Comp. Couple Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "137",
-      "names": "Bazarnitskyi/Dobrianska",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       },
       "rounds": [
         "Final"
@@ -22891,17 +22273,8 @@
       "number": "137",
       "names": "Bazarnitskyi/Dobrianska",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 231",
-      "event": "AC-PD Pre-Comp. Couple Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "137",
-      "names": "Bazarnitskyi/Dobrianska",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     },
     {
@@ -23041,20 +22414,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 228",
-      "event": "L-PD Pre-Comp. Assisted Basic LATIN (C/R)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       },
       "rounds": [
         "Final"
@@ -23067,17 +22428,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/J)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -23110,20 +22462,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 240",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       },
       "rounds": [
         "Final"
@@ -23136,17 +22476,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "L-PD Pre-Comp. Assisted Basic LATIN (C/J)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -23156,20 +22487,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 242",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/R)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       },
       "rounds": [
         "Final"
@@ -23304,20 +22623,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 228",
-      "event": "L-PD Pre-Comp. Assisted Basic LATIN (C/R)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       },
       "rounds": [
         "Final"
@@ -23330,17 +22637,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 232",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/J)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -23373,20 +22671,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 240",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       },
       "rounds": [
         "Final"
@@ -23399,17 +22685,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "L-PD Pre-Comp. Assisted Basic LATIN (C/J)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -23419,20 +22696,8 @@
       "number": "121",
       "names": "Vilensky/Korzon",
       "dancePlacements": {
-        "(": "1"
-      },
-      "rounds": [
-        "Final"
-      ]
-    },
-    {
-      "heat": "Heat 242",
-      "event": "L-PD Pre-Comp. Assisted Beginner LATIN (C/R)",
-      "placement": "1",
-      "number": "121",
-      "names": "Vilensky/Korzon",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       },
       "rounds": [
         "Final"
@@ -23447,17 +22712,8 @@
       "number": "230",
       "names": "Lysenko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 228",
-      "event": "A-JV1 Pre-Comp. Solo Individual Beginner LATIN (C/R)",
-      "placement": "1",
-      "number": "230",
-      "names": "Lysenko/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -23467,17 +22723,8 @@
       "number": "230",
       "names": "Lysenko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 236",
-      "event": "A-JV1 Pre-Comp. Solo Individual Beginner BALLROOM (W/T)",
-      "placement": "1",
-      "number": "230",
-      "names": "Lysenko/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "T": "1"
       }
     },
     {
@@ -23487,17 +22734,8 @@
       "number": "230",
       "names": "Lysenko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 237",
-      "event": "A-JV1 Pre-Comp. Solo Individual Pre-Bronze BALLROOM (W/Q)",
-      "placement": "1",
-      "number": "230",
-      "names": "Lysenko/",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "Q": "1"
       }
     },
     {
@@ -23507,17 +22745,8 @@
       "number": "230",
       "names": "Lysenko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 242",
-      "event": "A-JV1 Pre-Comp. Solo Individual Pre-Bronze LATIN (C/R)",
-      "placement": "1",
-      "number": "230",
-      "names": "Lysenko/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1"
       }
     },
     {
@@ -23597,17 +22826,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -23617,17 +22837,8 @@
       "number": "139",
       "names": "Kuruts/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 231",
-      "event": "G-PD Pre-Comp. Assisted Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "139",
-      "names": "Kuruts/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     },
     {
@@ -23637,17 +22848,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 239",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     },
     {
@@ -23657,17 +22859,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner LATIN (C/J)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     },
     {
@@ -23713,17 +22906,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 230",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -23733,17 +22917,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 239",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     },
     {
@@ -23753,17 +22928,8 @@
       "number": "132",
       "names": "Dobrianska/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "L-JV2 Pre-Comp. Assisted Beginner LATIN (C/J)",
-      "placement": "1",
-      "number": "132",
-      "names": "Dobrianska/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     }
   ],
@@ -23775,17 +22941,8 @@
       "number": "139",
       "names": "Kuruts/Borisova",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 231",
-      "event": "G-PD Pre-Comp. Assisted Beginner BALLROOM /LATIN (W/C)",
-      "placement": "1",
-      "number": "139",
-      "names": "Kuruts/Borisova",
-      "dancePlacements": {
-        "(": "1"
+        "W": "1",
+        "C": "1"
       }
     },
     {
@@ -23821,17 +22978,8 @@
       "number": "156",
       "names": "Komashko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 240",
-      "event": "A-JV1 Pre-Comp. Solo Individual Beginner LATIN (C/S)",
-      "placement": "1",
-      "number": "156",
-      "names": "Komashko/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1"
       }
     },
     {
@@ -23841,17 +22989,8 @@
       "number": "156",
       "names": "Komashko/",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 241",
-      "event": "A-JV1 Pre-Comp. Solo Individual Beginner LATIN (C/J)",
-      "placement": "1",
-      "number": "156",
-      "names": "Komashko/",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "J": "1"
       }
     }
   ],
@@ -31907,27 +31046,9 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 347",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (C/R/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 347",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (C/R/S)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "R": "1",
+        "S": "1"
       }
     },
     {
@@ -31937,17 +31058,8 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 348",
-      "event": "AC-JR2 Amateur Pre-Champ Proficiency LATIN  (P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -31957,47 +31069,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 352",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -32007,47 +31083,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 355",
-      "event": "AC-YTH Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     },
     {
@@ -32057,47 +31097,11 @@
       "number": "126",
       "names": "Nor-Arevian/Harting",
       "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
-      }
-    },
-    {
-      "heat": "Heat 359",
-      "event": "AC-JR2 Open Amateur Proficiency LATIN 5-Dance (C/S/R/P/J)",
-      "placement": "1",
-      "number": "126",
-      "names": "Nor-Arevian/Harting",
-      "dancePlacements": {
-        "(": "1"
+        "C": "1",
+        "S": "1",
+        "R": "1",
+        "P": "1",
+        "J": "1"
       }
     }
   ],

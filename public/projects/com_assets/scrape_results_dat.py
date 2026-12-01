@@ -239,12 +239,46 @@ def parse_row(cells, header):
         if idx < len(cells) and cells[idx]:
             marks[jid] = cells[idx]
 
-    placement = cells[-1] if cells else ''
+    # Scored (pre-comp) tables end "Avg.|Place", and the LAST dance adds
+    # "Overall|Place": the first Place is this dance, the trailing one the heat.
+    if 'Overall' in header and 'Place' in header:
+        place_idx = header.index('Place')
+        placement = cells[place_idx] if place_idx < len(cells) else ''
+    else:
+        placement = cells[-1] if cells else ''
     if not re.fullmatch(r'\d+', placement):
         # Recall rounds end in 'Recall'/'' rather than a placement.
         placement = ''
 
-    return {'number': number, 'names': names, 'marks': marks, 'placement': placement}
+    row = {'number': number, 'names': names, 'marks': marks, 'placement': placement}
+    if 'Overall' in header:
+        overall = cells[-1] if len(cells) == len(header) else ''
+        if re.fullmatch(r'\d+', overall):
+            row['overallPlacement'] = overall
+    return row
+
+
+def is_dance_heading_row(cells, next_line):
+    """Scored multi-dance heats name each dance in a one-cell table row ('|Waltz|')
+    instead of a bare heading line. A one-cell row can also be an empty recall row
+    ('|599 Young Spice/Schaaf|'), so require no back number AND a column header
+    ('Names'/'No.') on the very next line."""
+    if len(cells) != 1 or not cells[0] or re.match(r'\d', cells[0]):
+        return False
+    if not next_line or not next_line.startswith('|'):
+        return False
+    return split_cells(next_line)[0] in ('Names', 'No.')
+
+
+def dance_letters(event, dances):
+    """Summary column keys: the event's '(W/T)' initials when they line up with the
+    dances, else each dance's first letter."""
+    m = re.search(r'\(([^()]*)\)\s*$', event)
+    if m:
+        letters = [x.strip() for x in m.group(1).split('/') if x.strip()]
+        if len(letters) == len(dances):
+            return letters
+    return [(d['dance'] or 'D')[0].upper() for d in dances]
 
 
 def parse_summary_row(cells, header):
@@ -298,7 +332,11 @@ def parse_record(record):
     header = None
     in_summary = False
 
-    for line in lines[2:]:
+    body = lines[2:]
+    for li, line in enumerate(body):
+        if line.startswith('|') and is_dance_heading_row(
+                split_cells(line), body[li + 1] if li + 1 < len(body) else ''):
+            line = split_cells(line)[0]  # handle as a bare dance heading below
         if line.startswith('|'):
             cells = split_cells(line)
             if header is None:
@@ -346,6 +384,25 @@ def parse_record(record):
                     'dances': {letter: row['placement']},
                     'total': row['placement'], 'placement': row['placement'],
                 })
+
+    # Scored multi-dance heats have no "Final summary" table: build one per couple
+    # from the per-dance places plus the overall place on the last dance's table.
+    if not final_summary and len(dances) > 1 and any(
+            'overallPlacement' in r for d in dances for r in d['rows']):
+        letters = dance_letters(event, dances)
+        entries = {}
+        for letter, dance in zip(letters, dances):
+            for row in dance['rows']:
+                key = row['number'] or row['names']
+                e = entries.setdefault(key, {
+                    'number': row['number'], 'names': row['names'],
+                    'dances': {}, 'total': '', 'placement': '',
+                })
+                if row['placement']:
+                    e['dances'][letter] = row['placement']
+                if row.get('overallPlacement'):
+                    e['placement'] = e['total'] = row['overallPlacement']
+        final_summary = [e for e in entries.values() if e['placement']]
 
     return {
         'heat': heat,

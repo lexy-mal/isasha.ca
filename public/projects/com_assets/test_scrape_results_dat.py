@@ -191,6 +191,66 @@ class TestJudgeColumns(unittest.TestCase):
         self.assertEqual([j for _, j in judge_columns(header)], ["10", "18", "24"])
 
 
+# Scored (pre-comp) multi-dance heats name each dance in a one-cell TABLE row
+# ("|Waltz|") rather than a bare heading line, and the last dance's table carries
+# the overall result in extra "Overall|Place" columns. Parsed as one table, the
+# dance names became competitor rows and every couple was placed twice
+# (Toronto 2026 Heat 225: 53 heats, every competitor credited with 2 golds).
+SCORED_DAT = "\r\n".join([
+    "<117,223",
+    "=Heat 225: L-PD Pre-Comp. Assisted Beginner BALLROOM (W/T)",
+    "|Waltz|",
+    "|Names|02|04|06|07|12|Avg.|Place|",
+    "|157 Tse/Rozdorozhnyi|93|96|95|90|93|93.4|1|",
+    "|158 Ng/Patel|90|90|90|90|90|90|2|",
+    "|Tango|",
+    "|Names|02|04|06|07|12|Avg.|Place|Overall|Place|",
+    "|157 Tse/Rozdorozhnyi|92|92|95|90|93|92.4|2|92.9|1|",
+    "|158 Ng/Patel|93|93|93|93|93|93|1|91.5|2|",
+    ">",
+    # A one-cell row that IS a competitor (empty recall row) must stay a row.
+    "<1,2",
+    "Heat 300: Open Silver Waltz - Semi-final",
+    "|No.|10|18|Total|Recall|",
+    "|599 Young Spice/Schaaf|",
+    "|600 Ng/Patel|R|R|2|Recall|",
+    ">",
+    "",
+])
+
+
+class TestScoredMultiDanceHeats(unittest.TestCase):
+    def setUp(self):
+        self.recs = [parse_record(r) for r in split_records(SCORED_DAT)]
+        self.heat = self.recs[0]
+
+    def test_dance_name_rows_become_dances(self):
+        self.assertEqual([d['dance'] for d in self.heat['dances']], ['Waltz', 'Tango'])
+
+    def test_no_dance_name_parsed_as_a_competitor(self):
+        names = [r['names'] for d in self.heat['dances'] for r in d['rows']]
+        self.assertNotIn('Tango', names)
+        self.assertNotIn('Waltz', names)
+
+    def test_each_couple_appears_once_in_the_summary(self):
+        self.assertEqual([r['number'] for r in self.heat['finalSummary']], ['157', '158'])
+
+    def test_summary_uses_overall_place_and_per_dance_places(self):
+        by_num = {r['number']: r for r in self.heat['finalSummary']}
+        self.assertEqual(by_num['157']['placement'], '1')
+        self.assertEqual(by_num['158']['placement'], '2')
+        self.assertEqual(by_num['157']['dances'], {'W': '1', 'T': '2'})
+        self.assertEqual(by_num['158']['dances'], {'W': '2', 'T': '1'})
+
+    def test_per_dance_row_placement_is_that_dance(self):
+        tango = self.heat['dances'][1]['rows']
+        self.assertEqual([r['placement'] for r in tango], ['2', '1'])
+
+    def test_one_cell_competitor_row_is_still_a_row(self):
+        rows = self.recs[1]['dances'][0]['rows']
+        self.assertEqual([r['number'] for r in rows], ['599', '600'])
+
+
 class TestNonHeatRecords(unittest.TestCase):
     def test_combined_event_records_are_rejected_not_mangled(self):
         rec = "<1,2\r\n=Combined Event: Combined event award for: Pro-Am 9-Dance\r\n" \

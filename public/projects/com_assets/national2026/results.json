@@ -280932,7 +280932,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R/S)",
+        "dance": "ChaCha",
         "judges": [
           "12",
           "15",
@@ -280952,13 +280952,19 @@
               "40": "97"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "12",
+          "15",
+          "21",
+          "38",
+          "40"
+        ],
+        "rows": [
           {
             "number": "328",
             "names": "Saleh/Lama",
@@ -280970,13 +280976,19 @@
               "40": "96"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "12",
+          "15",
+          "21",
+          "38",
+          "40"
+        ],
+        "rows": [
           {
             "number": "328",
             "names": "Saleh/Lama",
@@ -280987,7 +280999,8 @@
               "38": "90",
               "40": "96"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -280997,25 +281010,9 @@
         "number": "328",
         "names": "Saleh/Lama",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "328",
-        "names": "Saleh/Lama",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "328",
-        "names": "Saleh/Lama",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
@@ -282083,7 +282080,7 @@
     ],
     "dances": [
       {
-        "dance": "(C/R/S)",
+        "dance": "ChaCha",
         "judges": [
           "12",
           "15",
@@ -282103,13 +282100,19 @@
               "40": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Rumba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Rumba",
+        "judges": [
+          "12",
+          "15",
+          "21",
+          "38",
+          "40"
+        ],
+        "rows": [
           {
             "number": "610",
             "names": "Zhang/Zhelasko",
@@ -282121,13 +282124,19 @@
               "40": "90"
             },
             "placement": "1"
-          },
-          {
-            "number": "",
-            "names": "Samba",
-            "marks": {},
-            "placement": ""
-          },
+          }
+        ]
+      },
+      {
+        "dance": "Samba",
+        "judges": [
+          "12",
+          "15",
+          "21",
+          "38",
+          "40"
+        ],
+        "rows": [
           {
             "number": "610",
             "names": "Zhang/Zhelasko",
@@ -282138,7 +282147,8 @@
               "38": "91",
               "40": "90"
             },
-            "placement": "1"
+            "placement": "1",
+            "overallPlacement": "1"
           }
         ]
       }
@@ -282148,25 +282158,9 @@
         "number": "610",
         "names": "Zhang/Zhelasko",
         "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "610",
-        "names": "Zhang/Zhelasko",
-        "dances": {
-          "(": "1"
-        },
-        "total": "1",
-        "placement": "1"
-      },
-      {
-        "number": "610",
-        "names": "Zhang/Zhelasko",
-        "dances": {
-          "(": "1"
+          "C": "1",
+          "R": "1",
+          "S": "1"
         },
         "total": "1",
         "placement": "1"
