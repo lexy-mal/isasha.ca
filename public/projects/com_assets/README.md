@@ -2,6 +2,9 @@
 
 This directory contains data for the Imperial Cup 2026 dance competition.
 
+For the current multi-competition setup and the daily scrape schedule, see
+[README_COMPETITIONS.md](README_COMPETITIONS.md).
+
 ## Files
 
 - **participants.json** — Participant entries indexed by name

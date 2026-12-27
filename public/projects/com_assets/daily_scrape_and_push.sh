@@ -5,8 +5,7 @@
 # systemd timer (and removing any leftover crontab line).
 #
 # Scheduled by: systemd --user timer isasha-daily-scrape.timer (OnCalendar 06:00).
-# Also historically installed via crontab (2026-08-17); that path is broken on this
-# host because /usr/bin/crontab lost its setgid bit — prefer the systemd timer.
+# Don't also schedule it from crontab: see README_COMPETITIONS.md, Daily Scrape Schedule.
 # Switched from national2026 to canamgala2026 on 2026-10-06, then to tordance2026 on
 # 2026-11-25 (Toronto DanceSport is Nov 28-29, 2026). Expires: 2026-12-06 (a week after).
 

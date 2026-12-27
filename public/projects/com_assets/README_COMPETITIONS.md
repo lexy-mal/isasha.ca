@@ -164,6 +164,50 @@ python3 scrape_data_flexible.py
 - The page must have person names in `<strong>` tags as "Entries for: PersonName"
 - Entry data must be in HTML tables with columns: Session@Time, (blank), Heat, Event
 
+## Daily Scrape Schedule
+
+`daily_scrape_and_push.sh` pulls, scrapes, and commits and pushes to `main` when data
+changed. It runs from a systemd user timer and disables that timer after `STOP_DATE`.
+
+**The job is currently off** (Toronto DanceSport 2026 expired on 2026-12-06).
+
+### Re-enable it for a new competition
+
+1. In `daily_scrape_and_push.sh`, update everything tied to the old competition:
+   `STOP_DATE` (about a week after the event), `DATA_DIR`, `HEAT_LISTS_URL`, and the
+   competition id passed to both scrapers. An old `STOP_DATE` makes the first run
+   remove the schedule without scraping.
+2. Push that change to `main`.
+3. Enable the timer:
+
+   ```bash
+   systemctl --user daemon-reload
+   systemctl --user enable --now isasha-daily-scrape.timer
+   systemctl --user list-timers isasha-daily-scrape.timer
+   ```
+
+The unit files live in `~/.config/systemd/user/`, outside this repo:
+`isasha-daily-scrape.service` (`Type=oneshot`, runs the script from this directory) and
+`isasha-daily-scrape.timer` (`OnCalendar=*-*-* 06:00:00`, `Persistent=true`).
+
+**Do not also add a crontab line.** Cron has no user bus, so the script cannot disable
+the timer from there, and a second schedule can outlive the first.
+
+### Check or stop it
+
+```bash
+tail -n 20 daily_scrape.log
+crontab -l | grep daily_scrape        # should print nothing
+systemctl --user disable --now isasha-daily-scrape.timer
+```
+
+If `crontab -l` reports `Permission denied`, `/usr/bin/crontab` has lost its setgid bit.
+The script cannot detect a leftover entry in that state. Repair it with:
+
+```bash
+sudo chgrp crontab /usr/bin/crontab && sudo chmod 2755 /usr/bin/crontab
+```
+
 ## Scraping Results
 
 ### Using the .dat Scraper (current)
